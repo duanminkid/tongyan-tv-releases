@@ -45,6 +45,8 @@ EDUCATION = (
     ("cctv-wisdom-dance", "getVideoListByColumn?id=TOPC1451559205464876&n=20&sort=desc&mode=2&serviceId=tvcctv",
      r"^\[小小智慧树\]跳舞真开心[：:]\s*(.+)$", 90, False),
 )
+WOW_ALIASES = ("WOW学英语", "Wow英语", "Steve and Maggie", "WattsEnglish", "瓦茨英语")
+WOW_TITLE = re.compile(r"wow(?:tv)?(?:学)?英语|steveandmaggie|wattsenglish|瓦茨英语", re.I)
 
 
 def address(value):
@@ -270,6 +272,14 @@ def refreshed_live(row):
     return row if media(row["url"]) else None
 
 
+def wow_probe(candidate):
+    term = WOW_ALIASES[NOW // 21600 % len(WOW_ALIASES)]
+    rows = cms(candidate["url"], ac="videolist", wd=term).get("list") or []
+    return [{"source": candidate["name"], "title": r["vod_name"], "id": str(r["vod_id"])}
+            for r in rows[:40] if WOW_TITLE.search(re.sub(r"[\s！!：:·]+", "", r.get("vod_name", "")))
+            and r.get("vod_id") and not FILTER.search(r["vod_name"])][:5]
+
+
 def education_probe(feed):
     album, query, pattern, minimum, last_first = feed
     rows = load(CCTV + query + "&p=1")["data"]["list"]
@@ -329,6 +339,8 @@ def main():
     candidates_today = {row["url"].rstrip("/"): row for row in
                         core + rotate(previous_candidates, 10) + rotate(rotating, 14)}
     vod = parallel(vod_probe, candidates_today.values())
+    wow_sample = rotate(list(candidates.values()), 16)
+    wow_matches = [row for group in parallel(wow_probe, wow_sample) for row in group]
 
     live = {}
     for feed in parallel(live_rows, LIVE):
@@ -367,7 +379,8 @@ def main():
     data = {"version": 2, "name": "瞳妍TV片源清单", "sources": without_health(vod_rows),
             "liveSources": [{"name": "瞳妍TV · 实测直播", "url": BASE + "live.m3u"}] if live_rows_ok else [],
             "liveRoutes": routes, "education": education, "liveDigest": hashlib.sha256(playlist.encode()).hexdigest(),
-            "sourceCoverage": {kind: sum(kind in row["kinds"] for row in vod_rows) for kind in KIND}}
+            "sourceCoverage": {kind: sum(kind in row["kinds"] for row in vod_rows) for kind in KIND},
+            "educationResearch": {"wowTitleMatches": len(wow_matches)}}
     previous_config = read_file("latest.json")
     if any(previous_config.get(k) != v for k, v in data.items()):
         data["revision"] = max(NOW * 1000, previous_config.get("revision", 0) + 1)
@@ -376,12 +389,14 @@ def main():
             raise SystemExit("Catalog exceeds application size limit.")
         atomic(DIR / "live.m3u", playlist)
         atomic(DIR / "latest.json", payload)
-    atomic(DIR / "health.json", json.dumps({"vod": vod_rows, "live": live_rows_ok, "education": education},
+    atomic(DIR / "health.json", json.dumps({"vod": vod_rows, "live": live_rows_ok, "education": education,
+                                          "wowMatches": wow_matches},
                                           ensure_ascii=False, indent=2) + "\n")
     coverage = {kind: sum(kind in row["kinds"] for row in vod) for kind in KIND}
     print(f"VOD directory candidates={len(candidates)}, checked={len(candidates_today)}, passed={len(vod)} {coverage}")
     print(f"Live candidates={len(live)}, segment verified={len(live_proposals)}, retained={len(live_rows_ok)}")
     print(f"Publisher education episodes={sum(map(len, education.values()))}")
+    print(f"Wow English CMS search: tested={len(wow_sample)}, title matches awaiting edition verification={len(wow_matches)}")
 
 
 if __name__ == "__main__":
