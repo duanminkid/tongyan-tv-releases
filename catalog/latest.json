@@ -12,6 +12,28 @@
       ]
     },
     {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
       "name": "量子",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
@@ -29,32 +51,10 @@
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
       "name": "🥑┃量子┃资源·ok线路1",
       "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
       ]
     },
     {
@@ -201,7 +201,7 @@
       }
     ]
   },
-  "liveDigest": "dfed5c25bbd0cbd8d1f7ae55e303805b0f91cbf5a501c8a20fa57318276351ee",
+  "liveDigest": "f0ebfb2c80b90f27715efbf17a2c68f90e2da823230b0fdabbb8a230caa09be8",
   "sourceCoverage": {
     "education": 0,
     "anime": 6,
@@ -209,5 +209,8 @@
     "tv": 3,
     "movie": 4
   },
-  "revision": 1796314545000
+  "educationResearch": {
+    "wowTitleMatches": 0
+  },
+  "revision": 1796314808000
 }
