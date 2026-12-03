@@ -8,7 +8,61 @@
         "movie",
         "variety"
       ],
-      "checked": 1796314118
+      "checked": 1796314397
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ],
+      "checked": 1796314397
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ],
+      "checked": 1796314397
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ],
+      "checked": 1796314397
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "checked": 1796314397
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ],
+      "checked": 1796314397
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1796314397
     },
     {
       "name": "暴风资源",
@@ -22,53 +76,8 @@
       "checked": 1796314118
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ],
-      "checked": 1796314118
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ],
-      "checked": 1796314118
-    },
-    {
       "name": "红果资源",
       "url": "https://hong.hgyx.vip/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ],
-      "checked": 1796314118
-    },
-    {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ],
-      "checked": 1796314118
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv"
-      ],
-      "checked": 1796314118
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ],
@@ -77,64 +86,82 @@
   ],
   "live": [
     {
-      "name": "FOX Live Now",
-      "group": "USA",
-      "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
-      "checked": 1796314118
-    },
-    {
-      "name": "Cheddar",
-      "group": "USA",
-      "url": "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8",
-      "checked": 1796314118
-    },
-    {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "CGTN",
       "group": "News",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "Sharjah TV",
       "group": "United Arab Emirates",
       "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "Al Wousta",
       "group": "United Arab Emirates",
       "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "Biz TV",
       "group": "USA",
       "url": "https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "Drybar Comedy",
       "group": "USA",
       "url": "https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "Bloomberg",
       "group": "USA",
       "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
     },
     {
       "name": "Music Channel",
       "group": "USA",
       "url": "http://media.boni-records.com/index.m3u8",
-      "checked": 1796314118
+      "checked": 1796314397
+    },
+    {
+      "name": "FOX Live Now",
+      "group": "USA",
+      "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
+      "checked": 1796314397
+    },
+    {
+      "name": "Cheddar",
+      "group": "USA",
+      "url": "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8",
+      "checked": 1796314397
+    },
+    {
+      "name": "Retro TV",
+      "group": "USA",
+      "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8",
+      "checked": 1796314397
+    },
+    {
+      "name": "Heartland",
+      "group": "USA",
+      "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8",
+      "checked": 1796314397
+    },
+    {
+      "name": "Rev'n",
+      "group": "USA",
+      "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8",
+      "checked": 1796314397
     }
   ],
   "education": {

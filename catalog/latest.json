@@ -12,16 +12,6 @@
       ]
     },
     {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
       "name": "量子",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
@@ -33,13 +23,6 @@
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
         "variety"
-      ]
-    },
-    {
-      "name": "红果资源",
-      "url": "https://hong.hgyx.vip/api.php/provide/vod",
-      "kinds": [
-        "anime"
       ]
     },
     {
@@ -64,6 +47,31 @@
     {
       "name": "🥑┃量子┃资源·ok线路1",
       "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "红果资源",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod",
       "kinds": [
         "anime"
       ]
@@ -195,6 +203,6 @@
       }
     ]
   },
-  "liveDigest": "416d51513d449dcadc03cf2d03a9f0fcc6c608d39a6681f4da26bde4572da398",
-  "revision": 1796314118000
+  "liveDigest": "b467902a167a6b9d45323afde4b6ac870926af2d6567bfedcba1ca913ad1a14d",
+  "revision": 1796314397000
 }
