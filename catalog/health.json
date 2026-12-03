@@ -1,0 +1,246 @@
+{
+  "vod": [
+    {
+      "name": "魔都动漫",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "红果资源",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv"
+      ],
+      "checked": 1796314118
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ],
+      "checked": 1796314118
+    }
+  ],
+  "live": [
+    {
+      "name": "FOX Live Now",
+      "group": "USA",
+      "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Cheddar",
+      "group": "USA",
+      "url": "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "CCTV-4 America",
+      "group": "General",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "CGTN",
+      "group": "News",
+      "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Sharjah TV",
+      "group": "United Arab Emirates",
+      "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Al Wousta",
+      "group": "United Arab Emirates",
+      "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Biz TV",
+      "group": "USA",
+      "url": "https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Drybar Comedy",
+      "group": "USA",
+      "url": "https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Bloomberg",
+      "group": "USA",
+      "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
+      "checked": 1796314118
+    },
+    {
+      "name": "Music Channel",
+      "group": "USA",
+      "url": "http://media.boni-records.com/index.m3u8",
+      "checked": 1796314118
+    }
+  ],
+  "education": {
+    "cctv-poems": [
+      {
+        "title": "塞下曲",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/0bc039c0a1ec41e8b14c193b78e5bfcb/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/03/VIDE6eu4LzV6VYn8mXPbK9rJ261203.shtml"
+        }
+      },
+      {
+        "title": "春晓",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/fb969ef562d740148b0751a961afb15f/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/03/VIDE2ODYbK0c9Tft9aPXj5HT261203.shtml"
+        }
+      },
+      {
+        "title": "静夜思",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/f891714220b1409185ed4c248c1330c2/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/02/03/VIDENw7c5GRXTQogyXIrCgJ9260203.shtml"
+        }
+      },
+      {
+        "title": "枫桥夜泊",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/11c46cc689b746f2ab27eccc383ef3c6/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/02/02/VIDEqboFALonsziRc4SjUTfa260202.shtml"
+        }
+      },
+      {
+        "title": "画鸡",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/bd2bd4d69d5745cfa488f005f9049188/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2025/09/26/VIDEUpTQZnpwdMJvpmHNz2cn250926.shtml"
+        }
+      },
+      {
+        "title": "赋得古原草送别",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/11c2eedacb0b4d82834e99b06b32d9c0/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2025/09/25/VIDEiEMAjycvrWWjc5nnHYyL250925.shtml"
+        }
+      }
+    ],
+    "cctv-textbooks": [
+      {
+        "title": "博物大观——印刷术",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/e81f13dccbe741abace5bf9c48c3ccba/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/03/VIDE5QX4VBp1XIV1kumdadST261203.shtml"
+        }
+      },
+      {
+        "title": "博物大观——关中画卷",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/131920fdf16f485c96a00b61945e3012/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/02/VIDESA29lzHmXF1Mki6Prhbk261202.shtml"
+        }
+      },
+      {
+        "title": "晋阳访古——国宝归来",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/f735aa6c06904e12b505866522a2d0ef/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/23/VIDE06MxaASLittVlGZSSmZB261123.shtml"
+        }
+      },
+      {
+        "title": "苍茫边塞——琵琶一曲干戈平",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/722e2e558ff54726b1f976856a97e9ae/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/20/VIDEqA4pDhBzCAZvLKCiMsjW261120.shtml"
+        }
+      },
+      {
+        "title": "苍茫边塞——照见征袍老泪倾",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/f7e3a385be604fbfa02fed7a4bac4ebb/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/19/VIDEq4FMqx8VZD1uDCXM5YGb261119.shtml"
+        }
+      },
+      {
+        "title": "夜雨潇湘——拜师问道",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/fc248a2e8b4e48cba75732b4c57c977a/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/18/VIDEey5DmH9BxpLN05woEDtL261118.shtml"
+        }
+      }
+    ],
+    "cctv-wisdom-dance": [
+      {
+        "title": "手指舞/形状娃娃",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/1186a86cd7f148199ec97412342b9e3a/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/02/VIDEhKtGqVB2w0lfX5FmPyxc261202.shtml"
+        }
+      },
+      {
+        "title": "碰碰舞",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/30a5be7d360f44b38d75189e278681e2/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/01/VIDEpPGoW0ijediB0OX2C5Q9261201.shtml"
+        }
+      }
+    ]
+  }
+}
