@@ -23,7 +23,7 @@ UPSTREAM = [
 IPTV = "https://iptv-org.github.io/iptv/"
 LIVE = [IPTV + path + ".m3u" for path in (
     "countries/cn", "countries/hk", "countries/mo", "countries/tw",
-    "languages/zho", "categories/kids", "categories/education", "categories/documentary",
+    "languages/zho", "categories/news", "categories/kids", "categories/education", "categories/documentary",
 )] + ["https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
 KIND = {
     "education": r"教育|科教|课程|公开课|知识|教学",
@@ -171,7 +171,9 @@ def vod_probe(candidate):
     for kind, type_id in by_kind.items():
         try:
             rows = cms(url, ac="videolist", pg=1, t=type_id).get("list") or []
-            for row in (r for r in rows if not FILTER.search(r.get("vod_name", ""))):
+            matching = [r for r in rows if not FILTER.search(r.get("vod_name", "")) and
+                        (str(r.get("type_id")) == str(type_id) or re.search(KIND[kind], r.get("type_name", "")))]
+            for row in matching[:2]:
                 if not row.get("vod_id"):
                     continue
                 if not row.get("vod_play_url"):
@@ -185,7 +187,8 @@ def vod_probe(candidate):
                             break
                     except (OSError, ValueError, subprocess.SubprocessError):
                         continue
-                break
+                if kind in supported:
+                    break
         except (OSError, ValueError, TypeError, subprocess.SubprocessError):
             continue
     return dict(candidate, kinds=sorted(supported)) if supported else None
@@ -333,8 +336,10 @@ def main():
             live.setdefault(row["url"], row)
     priority = [r for r in live.values() if channel_number(r["name"])]
     broader = [r for r in live.values() if not channel_number(r["name"])]
+    featured = [r for number in (1, 10, 14) for r in
+                [row for row in priority if channel_number(row["name"]) == number][:2]]
     live_today = {row["url"]: row for row in rotate(previous.get("live", []), 16)
-                  + rotate(priority, 15) + rotate(broader, 24)}
+                  + featured + rotate(priority, 15) + rotate(broader, 24)}
     live_proposals = parallel(refreshed_live, live_today.values())
     education = dict(previous.get("education", {}))
     for album, proposed in parallel(education_probe, EDUCATION):
@@ -361,7 +366,8 @@ def main():
     playlist = "\n".join(serialized) + "\n"
     data = {"version": 2, "name": "瞳妍TV片源清单", "sources": without_health(vod_rows),
             "liveSources": [{"name": "瞳妍TV · 实测直播", "url": BASE + "live.m3u"}] if live_rows_ok else [],
-            "liveRoutes": routes, "education": education, "liveDigest": hashlib.sha256(playlist.encode()).hexdigest()}
+            "liveRoutes": routes, "education": education, "liveDigest": hashlib.sha256(playlist.encode()).hexdigest(),
+            "sourceCoverage": {kind: sum(kind in row["kinds"] for row in vod_rows) for kind in KIND}}
     previous_config = read_file("latest.json")
     if any(previous_config.get(k) != v for k, v in data.items()):
         data["revision"] = max(NOW * 1000, previous_config.get("revision", 0) + 1)
