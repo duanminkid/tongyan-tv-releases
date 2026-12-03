@@ -1,5 +1,11 @@
 name: Refresh Tongyan TV source catalog
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/source-catalog.yml'
+      - 'catalog/candidates.json'
+      - 'catalog/refresh.py'
   schedule:
     - cron: '17 0,6,12,18 * * *'
   workflow_dispatch:
