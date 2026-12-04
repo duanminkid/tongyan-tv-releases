@@ -93,6 +93,12 @@
       "name": "CGTN",
       "group": "央视",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+    },
+    {
+      "number": 4,
+      "name": "CCTV-4",
+      "group": "央视",
+      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
     }
   ],
   "education": {
@@ -201,7 +207,7 @@
       }
     ]
   },
-  "liveDigest": "f0ebfb2c80b90f27715efbf17a2c68f90e2da823230b0fdabbb8a230caa09be8",
+  "liveDigest": "b99710b31829247a7cac2b3e4a777b73b4d9997b53312d57d9f132e7295d33ed",
   "sourceCoverage": {
     "education": 0,
     "anime": 6,
@@ -212,5 +218,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796314808000
+  "revision": 1796377186000
 }
