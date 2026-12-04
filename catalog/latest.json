@@ -12,10 +12,10 @@
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
-        "tv"
+        "anime"
       ]
     },
     {
@@ -27,17 +27,17 @@
       ]
     },
     {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "樱花资源",
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
         "variety"
-      ]
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
       ]
     },
     {
@@ -51,10 +51,10 @@
       ]
     },
     {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "tv"
       ]
     },
     {
@@ -86,7 +86,7 @@
       "number": 4,
       "name": "CCTV-4",
       "group": "央视",
-      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8"
+      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
     },
     {
       "number": 19,
@@ -98,7 +98,7 @@
       "number": 4,
       "name": "CCTV-4",
       "group": "央视",
-      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8"
     }
   ],
   "education": {
@@ -207,7 +207,7 @@
       }
     ]
   },
-  "liveDigest": "b99710b31829247a7cac2b3e4a777b73b4d9997b53312d57d9f132e7295d33ed",
+  "liveDigest": "013e45862477a17224c72aa93f6488cecc4eba3a5555380f309d055dfb2166ba",
   "sourceCoverage": {
     "education": 0,
     "anime": 6,
@@ -218,5 +218,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796377186000
+  "revision": 1796417254000
 }
