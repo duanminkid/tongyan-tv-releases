@@ -8,15 +8,23 @@
         "movie",
         "variety"
       ],
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "variety"
       ],
-      "checked": 1796417254
+      "checked": 1796456450
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ],
+      "checked": 1796456450
     },
     {
       "name": "🌼如意┃影视🌼",
@@ -24,6 +32,14 @@
       "kinds": [
         "movie",
         "variety"
+      ],
+      "checked": 1796456450
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
       ],
       "checked": 1796417254
     },
@@ -36,14 +52,6 @@
       "checked": 1796417254
     },
     {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ],
-      "checked": 1796417254
-    },
-    {
       "name": "🌼量子┃影视🌼",
       "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "kinds": [
@@ -51,14 +59,6 @@
         "movie",
         "tv",
         "variety"
-      ],
-      "checked": 1796417254
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
       ],
       "checked": 1796417254
     },
@@ -87,97 +87,109 @@
       "name": "Sharjah TV",
       "group": "United Arab Emirates",
       "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "TVR Info",
       "group": "News",
       "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "UzReport TV",
       "group": "News",
       "url": "https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "VBC News",
       "group": "News",
       "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "VEJA+ TV",
       "group": "News",
       "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "Velicham TV",
       "group": "News",
       "url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "Vesti FM",
       "group": "News",
       "url": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "Vinh Long TV 1",
       "group": "General;News",
       "url": "https://dethich.pw/thvl1/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "Visir",
       "group": "News",
       "url": "https://live.visir.is/hls-live/visir.smil/playlist.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "VoA TV",
       "group": "News",
       "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "VoA TV Persian",
       "group": "News",
       "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "First Channel (1TV)",
       "group": "Georgia",
       "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "First Channel /Education/ (2TV)",
       "group": "Georgia",
       "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "Imedi TV",
       "group": "Georgia",
       "url": "https://tv.cdn.xsg.ge/imedihd/index.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
     },
     {
       "name": "CGTN",
       "group": "News",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
-      "checked": 1796417254
+      "checked": 1796456450
+    },
+    {
+      "name": "Nickelodeon (Brazil)",
+      "group": "Kids",
+      "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+      "checked": 1796456450
+    },
+    {
+      "name": "Nickelodeon CIS",
+      "group": "Kids",
+      "url": "https://stream8.cinerama.uz/1500/playlist.m3u8",
+      "checked": 1796456450
     },
     {
       "name": "NDR International",
@@ -357,18 +369,6 @@
       "name": "VTV (Maldives)",
       "group": "News",
       "url": "https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8",
-      "checked": 1796314808
-    },
-    {
-      "name": "VTV News",
-      "group": "News",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8",
-      "checked": 1796314808
-    },
-    {
-      "name": "W14DK-D 14.2",
-      "group": "News",
-      "url": "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8",
       "checked": 1796314808
     }
   ],
