@@ -19,13 +19,6 @@
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
       "name": "🌼如意┃影视🌼",
       "url": "http://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
@@ -46,6 +39,13 @@
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
         "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
       ]
     },
     {
@@ -131,6 +131,12 @@
       "name": "CCTV-4",
       "group": "央视",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8"
+    },
+    {
+      "number": 13,
+      "name": "CCTV-13",
+      "group": "央视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
     }
   ],
   "education": {
@@ -309,7 +315,7 @@
       }
     ]
   },
-  "liveDigest": "b8731d7006a75dfa82bee0505ac7495823f1803d31ee00ff2314aa4d06209c42",
+  "liveDigest": "1aa75b31a535ee335beccf9c29b4c50a7b2f896264a93999294351bcd7df336e",
   "sourceCoverage": {
     "education": 0,
     "anime": 8,
@@ -320,5 +326,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796481163000
+  "revision": 1796502438000
 }
