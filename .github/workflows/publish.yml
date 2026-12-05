@@ -1,0 +1,29 @@
+name: Publish signed Tongyan TV 2.9.44
+on:
+  push:
+    branches: ['release-payload/v2.9.44']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd assets
+          sha256sum -c SHA256SUMS.txt
+          unzip -tq tongyan-tv-2.9.44-source.zip
+          gh release create v2.9.44 tongyan-tv-2.9.44.apk tongyan-tv-2.9.44-source.zip SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --target 40fb7b94a7850ff5997109a1e4f8879224ffff32 \
+            --title '瞳妍TV 2.9.44' --notes-file release-notes.txt --draft
+          mkdir -p "$RUNNER_TEMP/readback"
+          gh release download v2.9.44 --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/readback"
+          cmp tongyan-tv-2.9.44.apk "$RUNNER_TEMP/readback/tongyan-tv-2.9.44.apk"
+          cmp tongyan-tv-2.9.44-source.zip "$RUNNER_TEMP/readback/tongyan-tv-2.9.44-source.zip"
+          cmp SHA256SUMS.txt "$RUNNER_TEMP/readback/SHA256SUMS.txt"
+          gh release edit v2.9.44 --repo "$GITHUB_REPOSITORY" --draft=false --latest
