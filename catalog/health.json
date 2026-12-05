@@ -6,7 +6,7 @@
       "kinds": [
         "movie"
       ],
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "魔都动漫",
@@ -16,7 +16,41 @@
         "movie",
         "variety"
       ],
-      "checked": 1796481035
+      "checked": 1796481163
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ],
+      "checked": 1796481163
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1796481163
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1796481163
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ],
+      "checked": 1796481163
     },
     {
       "name": "樱花动漫",
@@ -76,40 +110,6 @@
       "checked": 1796481035
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ],
-      "checked": 1796481035
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1796481035
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ],
-      "checked": 1796456450
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1796456450
-    },
-    {
       "name": "红果资源",
       "url": "https://hong.hgyx.vip/api.php/provide/vod",
       "kinds": [
@@ -124,63 +124,189 @@
       "group": "浙江频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "浙江少儿",
       "group": "儿童频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "邯郸科技教育",
       "group": "地方频道",
       "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "浙江新闻",
       "group": "浙江频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "CGTN英语",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "CGTN纪录",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
       "format": "hls",
-      "checked": 1796481035
+      "checked": 1796481163
     },
     {
       "name": "CGTN",
       "group": "News",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
-      "checked": 1796481035,
+      "checked": 1796481163,
       "format": "hls"
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-      "checked": 1796481035,
+      "checked": 1796481163,
       "format": "hls"
+    },
+    {
+      "name": "Visir",
+      "group": "News",
+      "url": "https://live.visir.is/hls-live/visir.smil/playlist.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "VoA TV",
+      "group": "News",
+      "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "VoA TV Persian",
+      "group": "News",
+      "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "First Channel (1TV)",
+      "group": "Georgia",
+      "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "First Channel /Education/ (2TV)",
+      "group": "Georgia",
+      "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "Imedi TV",
+      "group": "Georgia",
+      "url": "https://tv.cdn.xsg.ge/imedihd/index.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "Acheloos",
+      "group": "Greece",
+      "url": "https://acheloostv.streamings.gr/live/stream/index.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "Kriti TV",
+      "group": "Greece",
+      "url": "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8",
+      "checked": 1796481163,
+      "format": "hls"
+    },
+    {
+      "name": "TVR 3 Ⓖ",
+      "group": "Romania",
+      "url": "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "TVR International Ⓖ",
+      "group": "Romania",
+      "url": "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "Telestar1",
+      "group": "Romania",
+      "url": "https://dvb.tennet.ro/mobile_tv/telestar.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "Antena 3 CNN",
+      "group": "Romania",
+      "url": "https://live3vox.antenaplay.ro/a3free/a3free.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "TVR Cluj Ⓖ",
+      "group": "Romania",
+      "url": "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "TVR Craiova Ⓖ",
+      "group": "Romania",
+      "url": "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "TVR Timișoara Ⓖ",
+      "group": "Romania",
+      "url": "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "TVR Tîrgu-Mureș Ⓖ",
+      "group": "Romania",
+      "url": "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "Россия 1",
+      "group": "Russia",
+      "url": "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
+      "format": "hls",
+      "checked": 1796481163
+    },
+    {
+      "name": "Россия-Культура Ⓢ",
+      "group": "Russia",
+      "url": "https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
+      "format": "hls",
+      "checked": 1796481163
     },
     {
       "name": "Nickelodeon (Brazil)",
@@ -384,116 +510,6 @@
       "url": "https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8",
       "format": "hls",
       "checked": 1796481035
-    },
-    {
-      "name": "Company Tv",
-      "group": "Italy",
-      "url": "https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796481035
-    },
-    {
-      "name": "Cremona 1",
-      "group": "Italy",
-      "url": "https://cdn2.streamshow.it/cloud-cremona1/cremona1/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796481035
-    },
-    {
-      "name": "Sharjah TV",
-      "group": "United Arab Emirates",
-      "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "TVR Info",
-      "group": "News",
-      "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "UzReport TV",
-      "group": "News",
-      "url": "https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "VBC News",
-      "group": "News",
-      "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "VEJA+ TV",
-      "group": "News",
-      "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "Velicham TV",
-      "group": "News",
-      "url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "Vesti FM",
-      "group": "News",
-      "url": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "Vinh Long TV 1",
-      "group": "General;News",
-      "url": "https://dethich.pw/thvl1/index.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "Visir",
-      "group": "News",
-      "url": "https://live.visir.is/hls-live/visir.smil/playlist.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "VoA TV",
-      "group": "News",
-      "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "VoA TV Persian",
-      "group": "News",
-      "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "First Channel (1TV)",
-      "group": "Georgia",
-      "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "First Channel /Education/ (2TV)",
-      "group": "Georgia",
-      "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "Imedi TV",
-      "group": "Georgia",
-      "url": "https://tv.cdn.xsg.ge/imedihd/index.m3u8",
-      "checked": 1796456450
-    },
-    {
-      "name": "Acheloos",
-      "group": "Greece",
-      "url": "https://acheloostv.streamings.gr/live/stream/index.m3u8",
-      "checked": 1796417254
-    },
-    {
-      "name": "Kriti TV",
-      "group": "Greece",
-      "url": "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8",
-      "checked": 1796417254
     }
   ],
   "education": {

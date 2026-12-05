@@ -19,6 +19,36 @@
       ]
     },
     {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
       "name": "樱花动漫",
       "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
       "kinds": [
@@ -66,36 +96,6 @@
         "anime",
         "movie",
         "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
         "variety"
       ]
     },
@@ -309,7 +309,7 @@
       }
     ]
   },
-  "liveDigest": "7c90847f0726ad4edd3624bee8aa9b52dbb6407b821faa583e98da82c7898482",
+  "liveDigest": "b8731d7006a75dfa82bee0505ac7495823f1803d31ee00ff2314aa4d06209c42",
   "sourceCoverage": {
     "education": 0,
     "anime": 8,
@@ -320,5 +320,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796481035000
+  "revision": 1796481163000
 }
