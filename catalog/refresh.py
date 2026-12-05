@@ -19,12 +19,19 @@ UPSTREAM = [
     "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
     "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/聚合接口/点播-采集站.json",
     "https://raw.githubusercontent.com/lubin776/tvbox-api-backup/main/tvbox/海量采集聚合接口.json",
+    "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/libretv_apis.json",
 ]
 IPTV = "https://iptv-org.github.io/iptv/"
 LIVE = [IPTV + path + ".m3u" for path in (
     "countries/cn", "countries/hk", "countries/mo", "countries/tw",
     "languages/zho", "categories/news", "categories/kids", "categories/education", "categories/documentary",
-)] + ["https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
+)] + [
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "https://live.zbds.top/tv/iptv4.m3u",
+    "https://m3u.ibert.me/fmml_ipv6.m3u",
+    "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+]
 KIND = {
     "education": r"教育|科教|课程|公开课|知识|教学",
     "anime": r"动漫|动画|番剧",
@@ -94,7 +101,8 @@ def read(url, limit=384 * 1024, *, ranged=False, referrer=None):
         if status in ("301", "302", "303", "307", "308") and redirect:
             url = urljoin(url, redirect)
             continue
-        if response.returncode != 0 or status not in ("200", "206"):
+        bounded_sample = ranged and response.returncode in (28, 63) and bool(body)
+        if (response.returncode != 0 and not bounded_sample) or status not in ("200", "206"):
             raise OSError(status or "network failure")
         return body, url
     raise OSError("too many redirects")
@@ -110,7 +118,7 @@ def sources(data):
     elif "api_site" in data:
         rows = data["api_site"].values()
     else:
-        rows = data.get("sources") or [s for s in data.get("sites", ()) if isinstance(s, dict)
+        rows = data.get("sources") or data.get("apis") or [s for s in data.get("sites", ()) if isinstance(s, dict)
                 and s.get("searchable", 1) != 0 and str(s.get("type", 1)) in ("0", "1")]
     for row in rows:
         if not isinstance(row, dict) or any(row.get(f) for f in ("adult", "isAdult", "is_adult")):
@@ -135,29 +143,45 @@ def cms(url, **query):
     return load(urlunsplit(p._replace(query=urlencode(values + list(query.items())))))
 
 
-def media(url, referrer=None):
+def is_ts(body):
+    return any(all(body[offset + packet * 188] == 0x47 for packet in range(5))
+               for offset in range(min(188, max(0, len(body) - 4 * 188))))
+
+
+def binary_media(body):
+    return len(body) >= 24 and (is_ts(body) or body[:2] in (b"\xff\xf1", b"\xff\xf9")
+                               or any(box in body[:64] for box in (b"ftyp", b"styp", b"moof")))
+
+
+def media_kind(url, referrer=None):
     for _ in range(3):
         p = address(url)
         if re.search(r"error|expired|placeholder|pirate", p.path, re.I):
-            return False
-        if re.search(r"\.(mp4|ts|m4s|aac)$", p.path, re.I):
-            body, _ = read(url, 128 * 1024, ranged=True, referrer=referrer)
-            return len(body) >= 24 and (body[0] in (0x47, 0xff) or
-                   any(box in body[:64] for box in (b"ftyp", b"styp", b"moof")))
+            return None
+        if not p.path.lower().endswith(".m3u8"):
+            sample, _ = read(url, 128 * 1024, ranged=True, referrer=referrer)
+            if is_ts(sample):
+                return "ts"
+            if binary_media(sample):
+                return "media"
+            if not sample.lstrip(b"\xef\xbb\xbf \r\n\t").startswith(b"#EXTM3U"):
+                return None
         body, final = read(url, 256 * 1024, referrer=referrer)
-        text = body.decode("utf-8-sig", errors="replace")
+        text = body.decode("utf-8-sig", errors="replace").lstrip()
         if not text.startswith("#EXTM3U"):
-            return False
+            return "ts" if is_ts(body) else None
         links = [line.strip() for line in text.splitlines() if line.strip() and not line.startswith("#")]
         if not links:
-            return False
+            return None
         if "#EXTINF:" in text:
-            url = urljoin(final, links[-1])
-            data, _ = read(url, 128 * 1024, ranged=True, referrer=referrer)
-            return len(data) >= 24 and (data[0] in (0x47, 0xff) or
-                   any(box in data[:64] for box in (b"ftyp", b"styp", b"moof")))
+            data, _ = read(urljoin(final, links[-1]), 128 * 1024, ranged=True, referrer=referrer)
+            return "hls" if binary_media(data) else None
         url = urljoin(final, links[0])
-    return False
+    return None
+
+
+def media(url, referrer=None):
+    return media_kind(url, referrer) is not None
 
 
 def vod_probe(candidate):
@@ -196,29 +220,58 @@ def vod_probe(candidate):
     return dict(candidate, kinds=sorted(supported)) if supported else None
 
 
+def live_candidate(name, group, url):
+    name = re.sub(r"\s*\(\d+p\)\s*$", "", name).strip()
+    if not name or FILTER.search(name + " " + group) or "XXX" in group.upper():
+        return None
+    try:
+        parts = address(url)
+    except ValueError:
+        return None
+    if parts.query or "|" in url or "@" in parts.path:
+        return None
+    return {"name": name[:80], "group": group[:32], "url": url}
+
+
 def live_rows(url):
     body, final = read(url, 2 * 1024 * 1024)
-    text = body.decode("utf-8-sig", errors="replace")
-    if not text.startswith("#EXTM3U"):
-        return []
+    try:
+        text = body.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = body.decode("gb18030", errors="replace")
     rows = []
+    if not text.lstrip().startswith("#EXTM3U"):
+        group = "直播"
+        for line in text.splitlines():
+            name, comma, value = line.strip().partition(",")
+            if not comma or name.startswith("#"):
+                continue
+            if value.strip().lower() == "#genre#":
+                group = name.strip()
+                continue
+            if "_" in group:
+                continue
+            for route in re.split(r"#(?=https?://)", value.strip(), flags=re.I):
+                if not route.lower().startswith(("http://", "https://")):
+                    continue
+                row = live_candidate(name, group, route)
+                if row:
+                    rows.append(row)
+        return rows
     info = ""
-    for line in text.splitlines():
+    for raw in text.splitlines():
+        line = raw.strip()
         if line.startswith("#EXTINF:"):
             info = line
         elif info and line and not line.startswith("#"):
-            name = re.sub(r"\s*\(\d+p\)\s*$", "", info.rpartition(",")[2]).strip()
+            name = info.rpartition(",")[2]
             group = re.search(r'group-title="([^"]+)"', info)
-            group = group[1] if group else "直播"
-            referrer = re.search(r'http-referrer="([^"]+)"', info)
-            try:
-                dest = urljoin(final, line.strip())
-                p = address(dest)
-                if (name and not FILTER.search(info) and not p.query and p.path.lower().endswith(".m3u8")
-                        and not referrer and "XXX" not in group.upper()):
-                    rows.append({"name": name[:80], "group": group[:32], "url": dest})
-            except ValueError:
-                pass
+            if not re.search(r'http-referr?er=|http-user-agent=', info, re.I):
+                row = live_candidate(name, group[1] if group else "直播", urljoin(final, line))
+                if row:
+                    rows.append(row)
+            info = ""
+        elif line.startswith("#EXTVLCOPT:"):
             info = ""
     return rows
 
@@ -269,7 +322,10 @@ def read_file(name):
 
 
 def refreshed_live(row):
-    return row if media(row["url"]) else None
+    kind = media_kind(row["url"])
+    if kind == "ts" or (kind == "hls" and urlsplit(row["url"]).path.lower().endswith(".m3u8")):
+        return dict(row, format=kind)
+    return None
 
 
 def wow_probe(candidate):
@@ -329,7 +385,9 @@ def main():
     for data in [seeds.get("vod", [])] + parallel(load, UPSTREAM):
         for row in sources(data):
             candidates.setdefault(row["url"].rstrip("/"), row)
-    core = list(sources(seeds.get("vod", [])))[:10]
+    core = list(sources(seeds.get("priorityVod", []) + seeds.get("vod", [])))[:12]
+    for row in core:
+        candidates.setdefault(row["url"].rstrip("/"), row)
     core_urls = {r["url"].rstrip("/") for r in core}
     for row in previous_vod:
         candidates.setdefault(row["url"].rstrip("/"), without_health([row])[0])
@@ -342,6 +400,8 @@ def main():
     wow_sample = rotate(list(candidates.values()), 16)
     wow_matches = [row for group in parallel(wow_probe, wow_sample) for row in group]
 
+    confirmed = [candidate for row in seeds.get("live", []) if
+                 (candidate := live_candidate(row["name"], row["group"], row["url"]))]
     live = {}
     for feed in parallel(live_rows, LIVE):
         for row in feed:
@@ -350,8 +410,9 @@ def main():
     broader = [r for r in live.values() if not channel_number(r["name"])]
     featured = [r for number in (1, 10, 14) for r in
                 [row for row in priority if channel_number(row["name"]) == number][:2]]
-    live_today = {row["url"]: row for row in rotate(previous.get("live", []), 16)
-                  + featured + rotate(priority, 15) + rotate(broader, 24)}
+    retained_priority = [row for row in previous.get("live", []) if channel_number(row["name"])][:12]
+    live_today = {row["url"]: row for row in confirmed + retained_priority
+                  + rotate(previous.get("live", []), 16) + featured + rotate(priority, 15) + rotate(broader, 24)}
     live_proposals = parallel(refreshed_live, live_today.values())
     education = dict(previous.get("education", {}))
     for album, proposed in parallel(education_probe, EDUCATION):
@@ -361,7 +422,7 @@ def main():
                 merged.setdefault(row["url"], row)
             education[album] = list(merged.values())[:12]
     vod_rows = stable(previous_vod, vod, lambda r: r["url"].rstrip("/"), 28)
-    live_rows_ok = stable(previous.get("live", []), live_proposals, lambda r: r["url"], 48)
+    live_rows_ok = stable(previous.get("live", []), live_proposals, lambda r: r["url"], 56)
     if not vod_rows and not live_rows_ok:
         raise SystemExit("No verified sources; last published catalog preserved.")
 
@@ -369,7 +430,7 @@ def main():
     routes = []
     for row in live_rows_ok:
         number = channel_number(row["name"])
-        if number:
+        if number and row.get("format") != "ts":
             name = "CGTN" if number == 19 else "CCTV-5+" if number == 18 else f"CCTV-{number}"
             routes.append({"number": number, "name": name, "group": "央视", "url": row["url"]})
         title = re.sub(r'[\r\n",]', '', row["name"])

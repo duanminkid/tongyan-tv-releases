@@ -3,6 +3,13 @@
   "name": "瞳妍TV片源清单",
   "sources": [
     {
+      "name": "新4K采集",
+      "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ]
+    },
+    {
       "name": "魔都动漫",
       "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "kinds": [
@@ -12,24 +19,19 @@
       ]
     },
     {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "name": "樱花动漫",
+      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
       "kinds": [
-        "variety"
+        "anime"
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
       "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
+        "anime",
         "movie",
+        "tv",
         "variety"
       ]
     },
@@ -38,6 +40,16 @@
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
         "anime"
+      ]
+    },
+    {
+      "name": "暴风资源 · 新接口",
+      "url": "https://apibfzy.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
       ]
     },
     {
@@ -58,20 +70,40 @@
       ]
     },
     {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "红果资源",
       "url": "https://hong.hgyx.vip/api.php/provide/vod",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
       ]
     }
   ],
@@ -105,7 +137,7 @@
     "cctv-poems": [
       {
         "title": "塞下曲",
-        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/0bc039c0a1ec41e8b14c193b78e5bfcb/main.m3u8?maxbr=2048",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/0bc039c0a1ec41e8b14c193b78e5bfcb/main.m3u8?maxbr=2048",
         "headers": {
           "Referer": "https://tv.cctv.com/2026/12/03/VIDE6eu4LzV6VYn8mXPbK9rJ261203.shtml"
         }
@@ -115,6 +147,41 @@
         "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/fb969ef562d740148b0751a961afb15f/main.m3u8?maxbr=2048",
         "headers": {
           "Referer": "https://tv.cctv.com/2026/12/03/VIDE2ODYbK0c9Tft9aPXj5HT261203.shtml"
+        }
+      },
+      {
+        "title": "凉州词",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/9d576af3144d480baf2a0c8b93679e1c/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2025/09/23/VIDEkHtEZo5UNPjjFz77KUTk250923.shtml"
+        }
+      },
+      {
+        "title": "登鹳雀楼",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/f57c0bc491474826bc2d4714a14afba8/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2025/09/22/VIDEgA5yX9KlT93FVe5XM5wn250922.shtml"
+        }
+      },
+      {
+        "title": "望庐山瀑布",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/d4e831b050da4107a82889877dafdddc/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2025/02/06/VIDEzf7LPJd0J2XVOW6IDDYF250206.shtml"
+        }
+      },
+      {
+        "title": "游子吟",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/b93ba493f067478c9849a29cdc0e9f41/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2024/10/22/VIDEI9HsXtft9nvqvzvKufN5241022.shtml"
+        }
+      },
+      {
+        "title": "塞下曲",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/0bc039c0a1ec41e8b14c193b78e5bfcb/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/03/VIDE6eu4LzV6VYn8mXPbK9rJ261203.shtml"
         }
       },
       {
@@ -147,6 +214,34 @@
       }
     ],
     "cctv-textbooks": [
+      {
+        "title": "博物大观——雅致宋韵",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/a433ad37c3d14c48a5ff63e3845d3b5a/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/04/VIDEZnKVNn4SPO6wgytWzJFC261204.shtml"
+        }
+      },
+      {
+        "title": "博物大观——印刷术",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/e81f13dccbe741abace5bf9c48c3ccba/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/03/VIDE5QX4VBp1XIV1kumdadST261203.shtml"
+        }
+      },
+      {
+        "title": "博物大观——关中画卷",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/131920fdf16f485c96a00b61945e3012/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/02/VIDESA29lzHmXF1Mki6Prhbk261202.shtml"
+        }
+      },
+      {
+        "title": "博物大观——木构玄机",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/ef133dac9d1244d0b24fba95392207bf/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/01/VIDEfoPs5QfAf02mNF1AUJvU261201.shtml"
+        }
+      },
       {
         "title": "博物大观——印刷术",
         "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/e81f13dccbe741abace5bf9c48c3ccba/main.m3u8?maxbr=2048",
@@ -200,6 +295,13 @@
       },
       {
         "title": "碰碰舞",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/30a5be7d360f44b38d75189e278681e2/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/01/VIDEpPGoW0ijediB0OX2C5Q9261201.shtml"
+        }
+      },
+      {
+        "title": "碰碰舞",
         "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/30a5be7d360f44b38d75189e278681e2/main.m3u8?maxbr=2048",
         "headers": {
           "Referer": "https://tv.cctv.com/2026/12/01/VIDEpPGoW0ijediB0OX2C5Q9261201.shtml"
@@ -207,16 +309,16 @@
       }
     ]
   },
-  "liveDigest": "7a1cff34ad5424f0a0aa3e669f1c9313763165b78aab04404b3af6ee08b348d1",
+  "liveDigest": "7c90847f0726ad4edd3624bee8aa9b52dbb6407b821faa583e98da82c7898482",
   "sourceCoverage": {
     "education": 0,
-    "anime": 6,
-    "variety": 5,
-    "tv": 3,
-    "movie": 4
+    "anime": 8,
+    "variety": 7,
+    "tv": 4,
+    "movie": 7
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796456450000
+  "revision": 1796481035000
 }
