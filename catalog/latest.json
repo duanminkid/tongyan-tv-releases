@@ -19,11 +19,32 @@
       ]
     },
     {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
       "name": "🌼如意┃影视🌼",
       "url": "http://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -42,10 +63,29 @@
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "name": "红果资源",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod",
       "kinds": [
         "tv"
+      ]
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
       ]
     },
     {
@@ -66,13 +106,6 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
       "name": "暴风资源 · 新接口",
       "url": "https://apibfzy.com/api.php/provide/vod",
       "kinds": [
@@ -80,30 +113,6 @@
         "movie",
         "tv",
         "variety"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "红果资源",
-      "url": "https://hong.hgyx.vip/api.php/provide/vod",
-      "kinds": [
-        "anime"
       ]
     }
   ],
@@ -315,16 +324,16 @@
       }
     ]
   },
-  "liveDigest": "1aa75b31a535ee335beccf9c29b4c50a7b2f896264a93999294351bcd7df336e",
+  "liveDigest": "d30f8db0c0914fc846aee91c471511f67a4fd9998ad78331a040f2a0d7a8b110",
   "sourceCoverage": {
     "education": 0,
     "anime": 8,
-    "variety": 7,
-    "tv": 4,
-    "movie": 7
+    "variety": 8,
+    "tv": 5,
+    "movie": 8
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796502438000
+  "revision": 1796542094000
 }
