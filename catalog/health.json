@@ -6,7 +6,7 @@
       "kinds": [
         "movie"
       ],
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "魔都动漫",
@@ -16,7 +16,32 @@
         "movie",
         "variety"
       ],
-      "checked": 1796588893
+      "checked": 1796630547
+    },
+    {
+      "name": "红果资源",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ],
+      "checked": 1796630547
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ],
+      "checked": 1796630547
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1796630547
     },
     {
       "name": "🌼魔都┃影视🌼",
@@ -26,7 +51,7 @@
         "movie",
         "variety"
       ],
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "如意资源网",
@@ -35,7 +60,7 @@
         "movie",
         "variety"
       ],
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "樱花资源",
@@ -43,24 +68,7 @@
       "kinds": [
         "variety"
       ],
-      "checked": 1796588893
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ],
-      "checked": 1796588893
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "量子",
@@ -75,14 +83,6 @@
       "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ],
-      "checked": 1796542094
-    },
-    {
-      "name": "红果资源",
-      "url": "https://hong.hgyx.vip/api.php/provide/vod",
-      "kinds": [
-        "tv"
       ],
       "checked": 1796542094
     },
@@ -134,62 +134,62 @@
       "group": "浙江频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "浙江少儿",
       "group": "儿童频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "邯郸科技教育",
       "group": "地方频道",
       "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "浙江新闻",
       "group": "浙江频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "CGTN英语",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "CGTN纪录",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "CGTN",
       "group": "News",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-      "checked": 1796588893,
+      "checked": 1796630547,
       "format": "hls"
     },
     {
@@ -197,7 +197,105 @@
       "group": "央视频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
       "format": "hls",
-      "checked": 1796588893
+      "checked": 1796630547
+    },
+    {
+      "name": "Best TV",
+      "group": "Greece",
+      "url": "https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8",
+      "checked": 1796630547,
+      "format": "hls"
+    },
+    {
+      "name": "Ionian Channel",
+      "group": "Greece",
+      "url": "https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8",
+      "checked": 1796630547,
+      "format": "hls"
+    },
+    {
+      "name": "Televizija Republike Srpske (RTRS)",
+      "group": "Bosnia and Herzegovina",
+      "url": "https://parh.rtrs.tv/tv/live/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "Rede Brasil",
+      "group": "Brazil",
+      "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "Visir",
+      "group": "News",
+      "url": "https://live.visir.is/hls-live/visir.smil/playlist.m3u8",
+      "checked": 1796630547,
+      "format": "hls"
+    },
+    {
+      "name": "VoA TV",
+      "group": "News",
+      "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
+      "checked": 1796630547,
+      "format": "hls"
+    },
+    {
+      "name": "VoA TV Persian",
+      "group": "News",
+      "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+      "checked": 1796630547,
+      "format": "hls"
+    },
+    {
+      "name": "First Channel (1TV)",
+      "group": "Georgia",
+      "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
+      "checked": 1796630547,
+      "format": "hls"
+    },
+    {
+      "name": "Aliman TV",
+      "group": "Lebanon",
+      "url": "https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "LRT Lituanica",
+      "group": "Lithuania",
+      "url": "https://stream-live.lrt.lt/lituanica/master.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "Lietuvos Rytas TV",
+      "group": "Lithuania",
+      "url": "https://live.lietuvosryto.tv/live/hls/eteris.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "Delfi TV",
+      "group": "Lithuania",
+      "url": "https://s1.dcdn.lt/live/televizija/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "One",
+      "group": "Malta",
+      "url": "https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8",
+      "format": "hls",
+      "checked": 1796630547
+    },
+    {
+      "name": "TeleFormula",
+      "group": "Mexico",
+      "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8",
+      "format": "hls",
+      "checked": 1796630547
     },
     {
       "name": "Antenna Sicilia",
@@ -422,104 +520,6 @@
       "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8",
       "format": "hls",
       "checked": 1796588893
-    },
-    {
-      "name": "3ABN Kids",
-      "group": "Animation;Kids;Religious",
-      "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796588893
-    },
-    {
-      "name": "13 Kids",
-      "group": "Kids",
-      "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-      "format": "hls",
-      "checked": 1796588893
-    },
-    {
-      "name": "Alert",
-      "group": "Greece",
-      "url": "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8",
-      "checked": 1796542094,
-      "format": "hls"
-    },
-    {
-      "name": "High TV",
-      "group": "Greece",
-      "url": "https://live.streams.ovh/hightv/hightv/playlist.m3u8",
-      "checked": 1796542094,
-      "format": "hls"
-    },
-    {
-      "name": "Kontra",
-      "group": "Greece",
-      "url": "https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8",
-      "checked": 1796542094,
-      "format": "hls"
-    },
-    {
-      "name": "One Channel",
-      "group": "Greece",
-      "url": "https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8",
-      "checked": 1796542094,
-      "format": "hls"
-    },
-    {
-      "name": "Best TV",
-      "group": "Greece",
-      "url": "https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8",
-      "checked": 1796542094,
-      "format": "hls"
-    },
-    {
-      "name": "Ionian Channel",
-      "group": "Greece",
-      "url": "https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8",
-      "checked": 1796542094,
-      "format": "hls"
-    },
-    {
-      "name": "Televizija Republike Srpske (RTRS)",
-      "group": "Bosnia and Herzegovina",
-      "url": "https://parh.rtrs.tv/tv/live/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796542094
-    },
-    {
-      "name": "Rede Brasil",
-      "group": "Brazil",
-      "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796542094
-    },
-    {
-      "name": "Visir",
-      "group": "News",
-      "url": "https://live.visir.is/hls-live/visir.smil/playlist.m3u8",
-      "checked": 1796502438,
-      "format": "hls"
-    },
-    {
-      "name": "VoA TV",
-      "group": "News",
-      "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
-      "checked": 1796502438,
-      "format": "hls"
-    },
-    {
-      "name": "VoA TV Persian",
-      "group": "News",
-      "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
-      "checked": 1796502438,
-      "format": "hls"
-    },
-    {
-      "name": "First Channel (1TV)",
-      "group": "Georgia",
-      "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
-      "checked": 1796502438,
-      "format": "hls"
     }
   ],
   "education": {
