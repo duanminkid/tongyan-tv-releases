@@ -19,6 +19,15 @@
       ]
     },
     {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "如意资源网",
       "url": "https://www.ryzy1.tv/api.php/provide/vod",
       "kinds": [
@@ -44,15 +53,6 @@
       "name": "🌼如意┃影视🌼",
       "url": "http://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
         "movie",
         "variety"
       ]
@@ -86,33 +86,6 @@
       "url": "https://hong.hgyx.vip/api.php/provide/vod",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "樱花动漫",
-      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "暴风资源 · 新接口",
-      "url": "https://apibfzy.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
       ]
     }
   ],
@@ -328,16 +301,16 @@
       }
     ]
   },
-  "liveDigest": "b0224ecb0d1f079e450ba016ec4ca32f95007222b44cd7420d6b9b08b2f4f95e",
+  "liveDigest": "0003dec46ffce3f4833ee8962675267758bfa88bf1335f918207b6027908c8d7",
   "sourceCoverage": {
     "education": 0,
-    "anime": 9,
-    "variety": 8,
-    "tv": 4,
-    "movie": 8
+    "anime": 6,
+    "variety": 6,
+    "tv": 2,
+    "movie": 6
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796697084000
+  "revision": 1796753898000
 }
