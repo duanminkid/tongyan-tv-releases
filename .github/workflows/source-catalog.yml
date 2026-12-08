@@ -26,7 +26,7 @@ jobs:
       - run: python3 catalog/refresh.py
       - name: Publish catalog and health
         run: |
-          git add catalog/latest.json catalog/live.m3u catalog/health.json
+          git add catalog/latest.json catalog/live.m3u catalog/live-quan.txt catalog/health.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified source catalog'
           git push origin HEAD:main

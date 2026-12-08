@@ -120,6 +120,10 @@
     {
       "name": "瞳妍TV · 实测直播",
       "url": "https://raw.githubusercontent.com/duanminkid/tongyan-tv-releases/main/catalog/live.m3u"
+    },
+    {
+      "name": "全网通直播",
+      "url": "https://raw.githubusercontent.com/duanminkid/tongyan-tv-releases/main/catalog/live-quan.txt"
     }
   ],
   "liveRoutes": [
@@ -335,5 +339,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796695024000
+  "revision": 1796697013434
 }

@@ -44,6 +44,7 @@ DYNAMIC = {"ac", "wd", "ids", "pg", "t"}
 NOW = int(time.time())
 USE_SYSTEM_PROXY = os.environ.get("TONGYAN_LOCAL_PROXY") == "1" and not os.environ.get("GITHUB_ACTIONS")
 CCTV = "https://api.cntv.cn/NewVideo/"
+QUAN = "http://xiang.hyperphp.com/quan.txt"
 EDUCATION = (
     ("cctv-poems", "getVideoListByAlbumIdNew?id=VIDAUw4U4rxtLHnKuKP9dFZV240226&serviceId=tvcctv&n=40&mode=0&pub=1",
      r"^《千秋诗颂》\s+([^/]+)$", 180, True),
@@ -377,6 +378,23 @@ def channel_number(name):
     return 19 if name.upper() == "CGTN" else 0
 
 
+def mirror_quan():
+    """Keep a local copy of the 全网通 TXT playlist so the app is not tied to one flaky host."""
+    target = DIR / "live-quan.txt"
+    try:
+        body, _ = read(QUAN, 512 * 1024)
+        text = body.decode("utf-8-sig", errors="replace").replace("\r\n", "\n").strip()
+        lines = [line.strip() for line in text.splitlines() if line.strip()]
+        channels = [line for line in lines if "," in line and not line.startswith("#")
+                    and not line.replace(" ", "").endswith(",#genre#")]
+        if not any(line.replace(" ", "").endswith(",#genre#") for line in lines) or len(channels) < 20:
+            raise ValueError("unexpected playlist")
+        atomic(target, text + "\n")
+    except (OSError, ValueError, subprocess.SubprocessError) as unavailable:
+        print(f"Quan mirror kept: {unavailable}")
+    return target.exists()
+
+
 def main():
     previous = read_file("health.json")
     seeds = read_file("candidates.json")
@@ -437,8 +455,12 @@ def main():
         group = re.sub(r'[\r\n"]', '', row["group"])
         serialized.extend((f'#EXTINF:-1 group-title="{group}",{title}', row["url"]))
     playlist = "\n".join(serialized) + "\n"
+    mirror_quan()
+    live_sources = [{"name": "瞳妍TV · 实测直播", "url": BASE + "live.m3u"}] if live_rows_ok else []
+    if (DIR / "live-quan.txt").exists():
+        live_sources.append({"name": "全网通直播", "url": BASE + "live-quan.txt"})
     data = {"version": 2, "name": "瞳妍TV片源清单", "sources": without_health(vod_rows),
-            "liveSources": [{"name": "瞳妍TV · 实测直播", "url": BASE + "live.m3u"}] if live_rows_ok else [],
+            "liveSources": live_sources,
             "liveRoutes": routes, "education": education, "liveDigest": hashlib.sha256(playlist.encode()).hexdigest(),
             "sourceCoverage": {kind: sum(kind in row["kinds"] for row in vod_rows) for kind in KIND},
             "educationResearch": {"wowTitleMatches": len(wow_matches)}}
