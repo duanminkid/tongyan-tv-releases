@@ -1,0 +1,21 @@
+name: perm probe 3
+on:
+  push:
+    branches: ['probe-perm3']
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: dump
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -x
+          echo '=== A: plain release no target'; gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name="probe-a-$(date +%s)" -f name=probe-a -f draft=true 2>&1 | head -5 || true
+          echo '=== B: tag ref create'; gh api -X POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/probe-b-$(date +%s)" -f sha="$(git rev-parse HEAD)" 2>&1 | head -5 || true
+          echo '=== C: release with target payload sha'; gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name="probe-c-$(date +%s)" -f name=probe-c -f draft=true -f target_commitish="c8095bc9e3ae4f2303ba1f42bd5386865c583b99" 2>&1 | head -5 || true
+          echo '=== D: does payload sha exist'; gh api "repos/$GITHUB_REPOSITORY/commits/c8095bc9e3ae4f2303ba1f42bd5386865c583b99" -q '.sha' 2>&1 | head -3 || true
