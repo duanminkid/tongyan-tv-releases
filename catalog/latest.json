@@ -19,34 +19,10 @@
       ]
     },
     {
-      "name": "红果资源",
-      "url": "https://hong.hgyx.vip/api.php/provide/vod",
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
       ]
     },
     {
@@ -65,10 +41,28 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "kinds": [
-        "anime"
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
       ]
     },
     {
@@ -79,13 +73,19 @@
       ]
     },
     {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime",
         "movie",
-        "tv",
         "variety"
+      ]
+    },
+    {
+      "name": "红果资源",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -324,7 +324,7 @@
       }
     ]
   },
-  "liveDigest": "8855aab39cc6bb5a2f4fd63a0320cb13a556a45c5729687552a973cbad80f3b3",
+  "liveDigest": "16b6fe0f7f6b98a0e50b52222bf8045c5b304fea631ae076ac12e3a711816cde",
   "sourceCoverage": {
     "education": 0,
     "anime": 9,
@@ -335,5 +335,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796630547000
+  "revision": 1796695024000
 }
