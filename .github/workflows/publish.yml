@@ -10,6 +10,10 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check the target commit
+        run: |
+          git cat-file -e "${GITHUB_SHA}^{commit}"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Verify and publish
         env:
           GH_TOKEN: ${{ github.token }}
