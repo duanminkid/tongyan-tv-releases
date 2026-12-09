@@ -19,6 +19,21 @@
       ]
     },
     {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "🌼魔都┃影视🌼",
       "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
@@ -39,21 +54,6 @@
       "name": "樱花资源",
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
         "variety"
       ]
     },
@@ -301,7 +301,7 @@
       }
     ]
   },
-  "liveDigest": "0003dec46ffce3f4833ee8962675267758bfa88bf1335f918207b6027908c8d7",
+  "liveDigest": "b338f1f6ef351eb3d8fd6f979fa8429d6e441cd9cbd332e21a3bc132639616d1",
   "sourceCoverage": {
     "education": 0,
     "anime": 6,
@@ -312,5 +312,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796753898000
+  "revision": 1796814941000
 }
