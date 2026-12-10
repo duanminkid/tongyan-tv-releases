@@ -19,10 +19,10 @@
       ]
     },
     {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
-        "variety"
+        "anime"
       ]
     },
     {
@@ -38,6 +38,13 @@
       "kinds": [
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -66,24 +73,10 @@
       ]
     },
     {
-      "name": "索尼资源",
-      "url": "https://suoniapi.com/api.php/provide/vod",
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
-        "movie"
-      ]
-    },
-    {
-      "name": "闪电资源",
-      "url": "https://sdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie"
-      ]
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
+        "variety"
       ]
     },
     {
@@ -97,17 +90,24 @@
       ]
     },
     {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "name": "量子资源 · 新接口",
+      "url": "https://lzzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "红果资源",
-      "url": "https://hong.hgyx.vip/api.php/provide/vod",
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "movie"
+      ]
+    },
+    {
+      "name": "闪电资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
       ]
     }
   ],
@@ -323,7 +323,7 @@
       }
     ]
   },
-  "liveDigest": "9953cf02d9f08c0f38f017c3bc4f16d7cb7308f8a70ba4f5fda8b2f5a0a8246c",
+  "liveDigest": "9f7cd027cbabd1b4321b3cc3c862bc32eedc3c8ab74fc9eca1ce25bc06d03897",
   "sourceCoverage": {
     "education": 0,
     "anime": 6,
@@ -334,5 +334,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796865994000
+  "revision": 1796942145000
 }
