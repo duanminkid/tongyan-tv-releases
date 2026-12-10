@@ -58,6 +58,14 @@
       ]
     },
     {
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "量子",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
@@ -305,12 +313,12 @@
   "sourceCoverage": {
     "education": 0,
     "anime": 6,
-    "variety": 6,
+    "variety": 7,
     "tv": 2,
-    "movie": 6
+    "movie": 7
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1796865581000
+  "revision": 1796865771000
 }
