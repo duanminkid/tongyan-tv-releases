@@ -117,20 +117,8 @@
       "url": "http://cj.rycjapi.com/api.php/provide/vod"
     },
     {
-      "name": "天涯资源",
-      "url": "https://tyyszy.com/api.php/provide/vod"
-    },
-    {
-      "name": "电影天堂",
-      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod"
-    },
-    {
       "name": "索尼资源",
       "url": "https://suoniapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "豪华资源",
-      "url": "https://hhzyapi.com/api.php/provide/vod"
     },
     {
       "name": "闪电资源",
@@ -141,6 +129,14 @@
     {
       "name": "新4K采集",
       "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod"
+    },
+    {
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "闪电资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod"
     }
   ],
   "live": [
