@@ -1,0 +1,26 @@
+name: Publish Tongyan TV release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Publish apk as release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION="${GITHUB_REF_NAME#v}"
+          APK="dist/tongyan-tv-${VERSION}.apk"
+          test -f "$APK"
+          gh release create "v${VERSION}" "$APK" \
+            --title "瞳妍tv ${VERSION}" \
+            --notes "瞳妍tv ${VERSION}"
