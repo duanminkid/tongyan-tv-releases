@@ -170,5 +170,25 @@
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8"
     }
+  ],
+  "verifiedVod": [
+    {
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ],
+      "verifiedAt": 1796865968,
+      "note": "2026-12-10 本机 curl 拉 index.m3u8 首段成功"
+    },
+    {
+      "name": "闪电资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ],
+      "verifiedAt": 1796865968,
+      "note": "2026-12-10 本机 curl 拉 index.m3u8 首段成功"
+    }
   ]
 }

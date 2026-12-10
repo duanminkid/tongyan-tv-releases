@@ -414,7 +414,11 @@ def main():
                                                           for old in previous_vod)]
     candidates_today = {row["url"].rstrip("/"): row for row in
                         core + rotate(previous_candidates, 10) + rotate(rotating, 14)}
-    vod = parallel(vod_probe, candidates_today.values())
+    # 人工实测过播放链路的源：Actions 在海外，国内 CDN 拉不到会误判成死源
+    trusted = [{"name": row["name"], "url": row["url"].rstrip("/"), "kinds": row.get("kinds") or ["movie"]}
+               for row in seeds.get("verifiedVod", [])
+               if row.get("url") and NOW - int(row.get("verifiedAt", 0)) < 30 * 86400]
+    vod = parallel(vod_probe, candidates_today.values()) + trusted
     wow_sample = rotate(list(candidates.values()), 16)
     wow_matches = [row for group in parallel(wow_probe, wow_sample) for row in group]
 
