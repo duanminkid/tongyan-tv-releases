@@ -21,6 +21,8 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           APK="dist/tongyan-tv-${VERSION}.apk"
           test -f "$APK"
-          gh release create "v${VERSION}" "$APK" \
-            --title "瞳妍tv ${VERSION}" \
-            --notes "瞳妍tv ${VERSION}"
+          # 带上校验文件，本机 book 同步和安装校验都靠它
+          (cd dist && sha256sum "tongyan-tv-${VERSION}.apk" > SHA256SUMS.txt)
+          gh release view "v${VERSION}" >/dev/null 2>&1 \
+            || gh release create "v${VERSION}" --title "瞳妍tv ${VERSION}" --notes "瞳妍tv ${VERSION}"
+          gh release upload "v${VERSION}" "$APK" "dist/SHA256SUMS.txt" --clobber
