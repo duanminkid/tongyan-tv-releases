@@ -6,7 +6,7 @@
       "kinds": [
         "movie"
       ],
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "魔都动漫",
@@ -16,7 +16,76 @@
         "movie",
         "variety"
       ],
-      "checked": 1796942145
+      "checked": 1797001188
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ],
+      "checked": 1797001188
+    },
+    {
+      "name": "闪电资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ],
+      "checked": 1797001188
     },
     {
       "name": "量子",
@@ -27,63 +96,10 @@
       "checked": 1796942145
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ],
-      "checked": 1796942145
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1796942145
-    },
-    {
       "name": "🥑┃量子┃资源·ok线路1",
       "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ],
-      "checked": 1796942145
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ],
-      "checked": 1796942145
-    },
-    {
-      "name": "如意资源",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1796942145
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1796942145
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
       ],
       "checked": 1796942145
     },
@@ -105,22 +121,6 @@
         "anime"
       ],
       "checked": 1796942145
-    },
-    {
-      "name": "索尼资源",
-      "url": "https://suoniapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie"
-      ],
-      "checked": 1796942145
-    },
-    {
-      "name": "闪电资源",
-      "url": "https://sdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie"
-      ],
-      "checked": 1796942145
     }
   ],
   "live": [
@@ -129,62 +129,62 @@
       "group": "浙江频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "浙江少儿",
       "group": "儿童频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "邯郸科技教育",
       "group": "地方频道",
       "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "浙江新闻",
       "group": "浙江频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "CGTN英语",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "CGTN纪录",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "CGTN",
       "group": "News",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-      "checked": 1796942145,
+      "checked": 1797001188,
       "format": "hls"
     },
     {
@@ -192,7 +192,126 @@
       "group": "央视频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
       "format": "hls",
-      "checked": 1796942145
+      "checked": 1797001188
+    },
+    {
+      "name": "GB News",
+      "group": "UK",
+      "url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "TalkTV",
+      "group": "UK",
+      "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Bloomberg TV",
+      "group": "UK",
+      "url": "https://bloomberg.com/media-manifest/streams/eu.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Arirang World",
+      "group": "UK",
+      "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Now 70s",
+      "group": "UK",
+      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Now 80s",
+      "group": "UK",
+      "url": "https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Now Rock",
+      "group": "UK",
+      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee 24 Ghanta",
+      "group": "News",
+      "url": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee 24 Kalak",
+      "group": "News",
+      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee 24 Taas",
+      "group": "News",
+      "url": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee Bharat",
+      "group": "News",
+      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee Delhi NCR Haryana",
+      "group": "News",
+      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee Kannada News",
+      "group": "News",
+      "url": "https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee Madhya Pradesh Chhattisgarh",
+      "group": "News",
+      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Zee News",
+      "group": "News",
+      "url": "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "Air Connect TV",
+      "group": "France",
+      "url": "https://tv.airconnectradio.com/live.m3u8",
+      "format": "hls",
+      "checked": 1797001188
+    },
+    {
+      "name": "音乐现场",
+      "group": "🎵音乐频道",
+      "url": "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797001188
     },
     {
       "name": "Lietuvos Rytas TV",
@@ -396,125 +515,6 @@
       "url": "https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8",
       "format": "hls",
       "checked": 1796871471
-    },
-    {
-      "name": "BBC News",
-      "group": "UK",
-      "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "GB News",
-      "group": "UK",
-      "url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "TalkTV",
-      "group": "UK",
-      "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "Bloomberg TV",
-      "group": "UK",
-      "url": "https://bloomberg.com/media-manifest/streams/eu.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "Arirang World",
-      "group": "UK",
-      "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "Now 70s",
-      "group": "UK",
-      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "Now 80s",
-      "group": "UK",
-      "url": "https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "Now Rock",
-      "group": "UK",
-      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1796871471
-    },
-    {
-      "name": "Zee 24 Ghanta",
-      "group": "News",
-      "url": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee 24 Kalak",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee 24 Taas",
-      "group": "News",
-      "url": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee Bharat",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee Delhi NCR Haryana",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee Kannada News",
-      "group": "News",
-      "url": "https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee Madhya Pradesh Chhattisgarh",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Zee News",
-      "group": "News",
-      "url": "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8",
-      "format": "hls",
-      "checked": 1796814941
-    },
-    {
-      "name": "Air Connect TV",
-      "group": "France",
-      "url": "https://tv.airconnectradio.com/live.m3u8",
-      "format": "hls",
-      "checked": 1796814941
     }
   ],
   "education": {
