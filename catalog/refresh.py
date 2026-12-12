@@ -31,7 +31,8 @@ LIVE = [IPTV + path + ".m3u" for path in (
     "https://m3u.ibert.me/fmml_ipv6.m3u",
     "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
-    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u",
+    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
     "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
 ]
 KIND = {
@@ -438,6 +439,12 @@ def main():
     live_today = {row["url"]: row for row in confirmed + retained_priority
                   + rotate(previous.get("live", []), 16) + featured + rotate(priority, 15) + rotate(broader, 24)}
     live_proposals = parallel(refreshed_live, live_today.values())
+    # 本机实测过的台（probe_live_local.py 写入）：Actions 在海外拉不到国内 CDN，
+    # 这批不参与探活直接进清单，30 天内有效。
+    trusted_live = [{"name": row["name"], "group": row.get("group") or "补充",
+                     "url": row["url"], "format": row.get("format") or "hls"}
+                    for row in seeds.get("verifiedLive", [])
+                    if row.get("url") and NOW - int(row.get("verifiedAt", 0)) < 30 * 86400]
     education = dict(previous.get("education", {}))
     for album, proposed in parallel(education_probe, EDUCATION):
         if proposed:
@@ -446,7 +453,8 @@ def main():
                 merged.setdefault(row["url"], row)
             education[album] = list(merged.values())[:12]
     vod_rows = stable(previous_vod, vod, lambda r: r["url"].rstrip("/"), 28)
-    live_rows_ok = stable(previous.get("live", []), live_proposals, lambda r: r["url"], 56)
+    live_rows_ok = stable(previous.get("live", []), live_proposals + trusted_live,
+                          lambda r: r["url"], 200)
     if not vod_rows and not live_rows_ok:
         raise SystemExit("No verified sources; last published catalog preserved.")
 
