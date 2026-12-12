@@ -19,23 +19,6 @@
       ]
     },
     {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "如意资源",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
       "name": "如意资源网",
       "url": "https://www.ryzy1.tv/api.php/provide/vod",
       "kinds": [
@@ -66,6 +49,23 @@
       ]
     },
     {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "索尼资源",
       "url": "https://suoniapi.com/api.php/provide/vod",
       "kinds": [
@@ -77,6 +77,59 @@
       "url": "https://sdzyapi.com/api.php/provide/vod",
       "kinds": [
         "movie"
+      ]
+    },
+    {
+      "name": "电影天堂采集",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv"
+      ]
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime"
+      ]
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ]
+    },
+    {
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv"
+      ]
+    },
+    {
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime"
       ]
     },
     {
@@ -323,16 +376,16 @@
       }
     ]
   },
-  "liveDigest": "436415b95fd9dfcce9bd48f66c0004c43557f2c0e04902e8ab7e1497492286de",
+  "liveDigest": "69dcdc7efc3a6d3532372561aa379bdb5a2a362a48547261f47052ce1f507a11",
   "sourceCoverage": {
     "education": 0,
-    "anime": 6,
-    "variety": 7,
-    "tv": 2,
-    "movie": 9
+    "anime": 9,
+    "variety": 9,
+    "tv": 8,
+    "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797001188000
+  "revision": 1797051610000
 }
