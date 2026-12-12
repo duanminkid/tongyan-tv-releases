@@ -19,6 +19,23 @@
       ]
     },
     {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
       "name": "木吉资源",
       "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "kinds": [
@@ -31,6 +48,13 @@
       "kinds": [
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -133,32 +157,8 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
       "name": "量子资源 · 新接口",
       "url": "https://lzzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -197,12 +197,6 @@
       "number": 32,
       "name": "CCTV-5+",
       "group": "五大联赛",
-      "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0"
-    },
-    {
-      "number": 32,
-      "name": "CCTV-5+",
-      "group": "五大联赛",
       "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p"
     },
     {
@@ -234,6 +228,12 @@
       "name": "广东体育",
       "group": "五大联赛",
       "url": "http://120.198.84.146:9901/tsfile/live/1015_1.m3u8"
+    },
+    {
+      "number": 34,
+      "name": "广东体育",
+      "group": "五大联赛",
+      "url": "http://php.jdshipin.com/PLTV/iptv.php?id=gdty"
     },
     {
       "number": 35,
@@ -281,6 +281,12 @@
       "number": 39,
       "name": "纬来体育",
       "group": "五大联赛",
+      "url": "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8"
+    },
+    {
+      "number": 39,
+      "name": "纬来体育",
+      "group": "五大联赛",
       "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8"
     },
     {
@@ -294,6 +300,12 @@
       "name": "精品体育",
       "group": "五大联赛",
       "url": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8"
+    },
+    {
+      "number": 41,
+      "name": "精品体育",
+      "group": "五大联赛",
+      "url": "https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8"
     },
     {
       "number": 41,
@@ -443,6 +455,12 @@
       "number": 57,
       "name": "Eurosport 2",
       "group": "五大联赛",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8"
+    },
+    {
+      "number": 57,
+      "name": "Eurosport 2",
+      "group": "五大联赛",
       "url": "http://213.91.179.28:8000/play/a04b"
     },
     {
@@ -450,12 +468,6 @@
       "name": "Eurosport 2",
       "group": "五大联赛",
       "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8"
-    },
-    {
-      "number": 57,
-      "name": "Eurosport 2",
-      "group": "五大联赛",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
     },
     {
       "number": 58,
@@ -486,6 +498,12 @@
       "name": "皇马台 Real Madrid TV",
       "group": "五大联赛",
       "url": "http://90.163.85.113:8093/stream/26/index.m3u8"
+    },
+    {
+      "number": 62,
+      "name": "队报频道 L'Équipe",
+      "group": "五大联赛",
+      "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
     },
     {
       "number": 19,
@@ -688,7 +706,7 @@
       }
     ]
   },
-  "liveDigest": "38687cf7265fcfb504016062572317f12bda3905e986364a099f4bccabd6bc4d",
+  "liveDigest": "9e68f5d35240926834f71b2890b0921eb72667e6ab96c3469dd2910c9ecbdbeb",
   "sourceCoverage": {
     "education": 0,
     "anime": 9,
@@ -699,5 +717,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797089906000
+  "revision": 1797090136000
 }
