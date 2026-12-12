@@ -19,6 +19,20 @@
       ]
     },
     {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "量子资源 · 新接口",
+      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "如意资源网",
       "url": "https://www.ryzy1.tv/api.php/provide/vod",
       "kinds": [
@@ -30,6 +44,16 @@
       "name": "樱花资源",
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
         "variety"
       ]
     },
@@ -49,20 +73,10 @@
       ]
     },
     {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "如意资源",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
+        "anime"
       ]
     },
     {
@@ -133,34 +147,20 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime",
         "movie",
-        "tv",
         "variety"
       ]
     },
     {
-      "name": "量子资源 · 新接口",
-      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "movie",
+        "variety"
       ]
     }
   ],
@@ -376,7 +376,7 @@
       }
     ]
   },
-  "liveDigest": "69dcdc7efc3a6d3532372561aa379bdb5a2a362a48547261f47052ce1f507a11",
+  "liveDigest": "f0cead75d85566ac53d493c5536aaae8e83017d36d122933cac6996e9fe7e4ea",
   "sourceCoverage": {
     "education": 0,
     "anime": 9,
@@ -387,5 +387,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797051610000
+  "revision": 1797051881000
 }
