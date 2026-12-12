@@ -31,6 +31,8 @@ LIVE = [IPTV + path + ".m3u" for path in (
     "https://m3u.ibert.me/fmml_ipv6.m3u",
     "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
 ]
 KIND = {
     "education": r"教育|科教|课程|公开课|知识|教学",

@@ -169,21 +169,6 @@
       "name": "CGTN纪录",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8"
-    },
-    {
-      "name": "fanmingming 直播",
-      "group": "补充",
-      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u"
-    },
-    {
-      "name": "vbskycn IPv4 直播",
-      "group": "补充",
-      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
-    },
-    {
-      "name": "iptv-org 中国区",
-      "group": "补充",
-      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
     }
   ],
   "verifiedVod": [
