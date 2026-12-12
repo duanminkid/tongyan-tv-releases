@@ -458,8 +458,22 @@ def main():
     if not vod_rows and not live_rows_ok:
         raise SystemExit("No verified sources; last published catalog preserved.")
 
+    # 五大联赛等分组频道（本机探活后写入 candidates.json 的 verifiedSports）：
+    # 直接进 liveRoutes，应用端按 number+name 并进对应频道，不需要重装 apk
+    sports = []
+    seen_sports = set()
+    for row in seeds.get("verifiedSports", []):
+        url = row.get("url")
+        number = int(row.get("number") or 0)
+        if not url or number <= 0 or NOW - int(row.get("verifiedAt", 0)) >= 30 * 86400:
+            continue
+        if (number, url) in seen_sports:
+            continue
+        seen_sports.add((number, url))
+        sports.append({"number": number, "name": row["name"][:80],
+                       "group": (row.get("group") or "五大联赛")[:32], "url": url})
     serialized = ["#EXTM3U"]
-    routes = []
+    routes = list(sports[:240])
     for row in live_rows_ok:
         number = channel_number(row["name"])
         if number and row.get("format") != "ts":
