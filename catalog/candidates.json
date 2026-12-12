@@ -169,6 +169,21 @@
       "name": "CGTN纪录",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8"
+    },
+    {
+      "name": "fanmingming 直播",
+      "group": "补充",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u"
+    },
+    {
+      "name": "vbskycn IPv4 直播",
+      "group": "补充",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
+    },
+    {
+      "name": "iptv-org 中国区",
+      "group": "补充",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
     }
   ],
   "verifiedVod": [
@@ -189,6 +204,71 @@
       ],
       "verifiedAt": 1796865968,
       "note": "2026-12-10 本机 curl 拉 index.m3u8 首段成功"
+    },
+    {
+      "name": "电影天堂采集",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "verifiedAt": 1797051454,
+      "note": "2026-12-12 本机 curl ?ac=list 返回 200 且 total 正常"
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "verifiedAt": 1797051454,
+      "note": "2026-12-12 本机 curl ?ac=list 返回 200 且 total 正常"
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "variety"
+      ],
+      "verifiedAt": 1797051454,
+      "note": "2026-12-12 本机 curl ?ac=list 返回 200 且 total 正常"
+    },
+    {
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "verifiedAt": 1797051454,
+      "note": "2026-12-12 本机 curl ?ac=list 返回 200 且 total 正常"
+    },
+    {
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "verifiedAt": 1797051454,
+      "note": "2026-12-12 本机 curl ?ac=list 返回 200 且 total 正常"
+    },
+    {
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "verifiedAt": 1797051454,
+      "note": "2026-12-12 本机 curl ?ac=list 返回 200 且 total 正常"
     }
   ]
 }
