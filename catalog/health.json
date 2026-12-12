@@ -6,7 +6,7 @@
       "kinds": [
         "movie"
       ],
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "魔都动漫",
@@ -16,7 +16,116 @@
         "movie",
         "variety"
       ],
-      "checked": 1797051881
+      "checked": 1797053124
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "闪电资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "电影天堂采集",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "variety"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "checked": 1797053124
+    },
+    {
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "checked": 1797053124
     },
     {
       "name": "量子",
@@ -35,23 +144,6 @@
       "checked": 1797051881
     },
     {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ],
-      "checked": 1797051881
-    },
-    {
       "name": "🌼量子┃影视🌼",
       "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "kinds": [
@@ -63,101 +155,9 @@
       "checked": 1797051881
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ],
-      "checked": 1797051881
-    },
-    {
       "name": "🥑┃量子┃资源·ok线路1",
       "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
-        "anime"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "索尼资源",
-      "url": "https://suoniapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "闪电资源",
-      "url": "https://sdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "电影天堂采集",
-      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "tv"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "非凡资源",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "光速资源",
-      "url": "https://api.guangsuapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "tv",
-        "variety"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "无尽资源",
-      "url": "https://api.wujinapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "tv",
-        "anime",
-        "variety"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "tv"
-      ],
-      "checked": 1797051881
-    },
-    {
-      "name": "百度资源",
-      "url": "https://api.apibdzy.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "tv",
         "anime"
       ],
       "checked": 1797051881
@@ -185,65 +185,65 @@
   "live": [
     {
       "name": "浙江少儿",
-      "group": "浙江频道",
+      "group": "儿童频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "浙江少儿",
       "group": "儿童频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "邯郸科技教育",
       "group": "地方频道",
       "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
-      "name": "浙江新闻",
-      "group": "浙江频道",
+      "name": "浙江公共新闻",
+      "group": "地方频道",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "CGTN英语",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "CGTN纪录",
       "group": "央视IPV4",
       "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "CGTN",
       "group": "News",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
     },
     {
       "name": "CCTV-4 America",
       "group": "General",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-      "checked": 1797051881,
+      "checked": 1797053124,
       "format": "hls"
     },
     {
@@ -251,7 +251,1281 @@
       "group": "央视频道",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
       "format": "hls",
-      "checked": 1797051881
+      "checked": 1797053124
+    },
+    {
+      "name": "Delfi TV",
+      "group": "Lithuania",
+      "url": "https://s1.dcdn.lt/live/televizija/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "One",
+      "group": "Malta",
+      "url": "https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "TeleFormula",
+      "group": "Mexico",
+      "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Antenna Sicilia",
+      "group": "Italy",
+      "url": "https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Guangdong Satellite TV",
+      "group": "Undefined",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Harbin Movie Channel",
+      "group": "Movies",
+      "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Hebei TV",
+      "group": "General",
+      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Hunan Economy Channel",
+      "group": "General",
+      "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Hunan TV",
+      "group": "Undefined",
+      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "GB News",
+      "group": "UK",
+      "url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "PTV (Ukraine)",
+      "group": "News",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Public TV",
+      "group": "News",
+      "url": "https://cdn.pishow.tv/ott/live/439/master.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Pudhari News",
+      "group": "News",
+      "url": "https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Puranoticia TV",
+      "group": "News",
+      "url": "https://pnt.janusmedia.tv/hls/pnt.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Puthiya Thalaimurai",
+      "group": "News",
+      "url": "https://cdn.pishow.tv/ott/live/1261/master.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "Puthiya Thalaimurai Express",
+      "group": "News",
+      "url": "https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "延边2",
+      "group": "地方频道",
+      "url": "http://stream5.jlntv.cn/wq/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "东方卫视",
+      "group": "卫视频道",
+      "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "湖南卫视",
+      "group": "卫视频道",
+      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "山西卫视",
+      "group": "卫视频道",
+      "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "延边卫视",
+      "group": "卫视频道",
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江卫视",
+      "group": "卫视频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "苏州4K",
+      "group": "卫视频道",
+      "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "九台综合",
+      "group": "地方频道",
+      "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "任丘综合",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "余姚综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "余杭综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "兴隆综合",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "剑阁综合",
+      "group": "地方频道",
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "南京教科",
+      "group": "地方频道",
+      "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "名山综合",
+      "group": "地方频道",
+      "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "天祝综合",
+      "group": "地方频道",
+      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "平泉综合",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "广元公共",
+      "group": "地方频道",
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "广元综合",
+      "group": "地方频道",
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "广德生活",
+      "group": "地方频道",
+      "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "广西国际",
+      "group": "地方频道",
+      "url": "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "庆元综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "德惠综合",
+      "group": "地方频道",
+      "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "怀仁综合",
+      "group": "地方频道",
+      "url": "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "敦化一套",
+      "group": "地方频道",
+      "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "新昌生活",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "新闻综合",
+      "group": "地方频道",
+      "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "昌黎综合",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "朝天综合",
+      "group": "地方频道",
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "松阳综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "武进生活",
+      "group": "地方频道",
+      "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "永昌综合",
+      "group": "地方频道",
+      "url": "https://play.kankanlive.com/live/1652755738635915.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "汪清综合",
+      "group": "地方频道",
+      "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "洞头综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江国际",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江教科",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江教育",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江新闻",
+      "group": "地方频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江民生",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江留学",
+      "group": "地方频道",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江经济",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江经视",
+      "group": "地方频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江遂昌",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江钱江",
+      "group": "地方频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "白银综合",
+      "group": "地方频道",
+      "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "福州生活",
+      "group": "地方频道",
+      "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "绍兴公共",
+      "group": "地方频道",
+      "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "荥经综合",
+      "group": "地方频道",
+      "url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "萧山生活",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "萧山综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "西峰综合",
+      "group": "地方频道",
+      "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "邢台生活",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "邢台综合",
+      "group": "地方频道",
+      "url": "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "邯郸新闻",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "长白朝语",
+      "group": "地方频道",
+      "url": "http://hplayer1.juyun.tv:80/camera/11344136.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "之江纪录",
+      "group": "纪录频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江国际",
+      "group": "浙江频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江教科",
+      "group": "浙江频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "河北4K",
+      "group": "4K8K频道",
+      "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江卫视",
+      "group": "📡卫视频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "湖南卫视",
+      "group": "📡卫视频道",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江生活",
+      "group": "☘️浙江频道",
+      "url": "http://ls.qingting.fm/live/1099.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江民生",
+      "group": "☘️浙江频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江新闻",
+      "group": "☘️浙江频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江少儿",
+      "group": "☘️浙江频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江经济",
+      "group": "☘️浙江频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "之江纪录",
+      "group": "☘️浙江频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江经视",
+      "group": "☘️浙江频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "萧山生活",
+      "group": "☘️浙江频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "嵊泗综合",
+      "group": "☘️浙江频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "余姚综合",
+      "group": "☘️浙江频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "北京新闻",
+      "group": "☘️北京频道",
+      "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "第一财经",
+      "group": "☘️上海频道",
+      "url": "http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "都市剧场",
+      "group": "☘️上海频道",
+      "url": "https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "辽宁都市",
+      "group": "☘️辽宁频道",
+      "url": "https://ls.qingting.fm/live/1099/64k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "青川综合",
+      "group": "☘️四川频道",
+      "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "陕西公共",
+      "group": "☘️陕西频道",
+      "url": "http://ls.qingting.fm/live/1222.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "福建新闻",
+      "group": "☘️福建频道",
+      "url": "http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "福建经济",
+      "group": "☘️福建频道",
+      "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "海南新闻",
+      "group": "☘️海南频道",
+      "url": "http://ls.qingting.fm/live/1861.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "邢台综合",
+      "group": "☘️河北频道",
+      "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "衡水公共",
+      "group": "☘️河北频道",
+      "url": "http://ls.qingting.fm/live/2810.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "滦平新闻",
+      "group": "☘️河北频道",
+      "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "河北农民",
+      "group": "☘️河北频道",
+      "url": "https://ls.qingting.fm/live/1650/64k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "河北农民",
+      "group": "☘️河北频道",
+      "url": "http://ls.qingting.fm/live/1650.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "甘肃经济",
+      "group": "☘️甘肃频道",
+      "url": "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "甘肃都市",
+      "group": "☘️甘肃频道",
+      "url": "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "六安公共",
+      "group": "☘️安徽频道",
+      "url": "http://ls.qingting.fm/live/1794199.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "延边卫视",
+      "group": "☘️吉林频道",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "吉林乡村",
+      "group": "☘️吉林频道",
+      "url": "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "凤凰香港",
+      "group": "🌊港·澳·台",
+      "url": "https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "纬来体育",
+      "group": "🌊港·澳·台",
+      "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "纬来体育",
+      "group": "🌊港·澳·台",
+      "url": "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "无线新闻",
+      "group": "🌊港·澳·台",
+      "url": "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "东森超视",
+      "group": "🌊港·澳·台",
+      "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "精品体育",
+      "group": "🏀体育频道",
+      "url": "https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9b30ca7.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "精品体育",
+      "group": "🏀体育频道",
+      "url": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "足球频道",
+      "group": "🏀体育频道",
+      "url": "https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "音乐现场",
+      "group": "🎵音乐频道",
+      "url": "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "上虞新商都",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "中国蓝新闻",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "余杭未来E",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "哈尔滨娱乐",
+      "group": "地方频道",
+      "url": "https://stream.hrbtv.net/ylpd/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "哈尔滨资讯",
+      "group": "地方频道",
+      "url": "http://stream.hrbtv.net/zxpd/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "文山州公共",
+      "group": "地方频道",
+      "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "普陀电视台",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江休闲台",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "甘南县综合",
+      "group": "地方频道",
+      "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "青田电视台",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "营山电视台",
+      "group": "☘️四川频道",
+      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "黑龙江少儿",
+      "group": "☘️黑龙江频道",
+      "url": "https://ls.qingting.fm/live/4972/64k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "黑龙江新闻",
+      "group": "☘️黑龙江频道",
+      "url": "https://ls.qingting.fm/live/4974/64k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "CGTN法语",
+      "group": "央视频道",
+      "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "CGTN西语",
+      "group": "央视频道",
+      "url": "https://0472.org/hls/cgtnx.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "CGTN阿语",
+      "group": "央视频道",
+      "url": "https://0472.org/hls/cgtna.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "东方卫视4K",
+      "group": "卫视频道",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "东阳影视生活",
+      "group": "电影频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "南宁影视娱乐",
+      "group": "电影频道",
+      "url": "http://hls.nntv.cn/nnlive/YSYL_244.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江教科影视",
+      "group": "电影频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "上虞文化影院",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "东莞新闻综合",
+      "group": "地方频道",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "云和新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "余姚姚江文化",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "余姚新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "兰溪新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "南京新闻综合",
+      "group": "地方频道",
+      "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "嘉兴新闻综合",
+      "group": "地方频道",
+      "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "平湖民生休闲",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "开化国家公园",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "张掖新闻综合",
+      "group": "地方频道",
+      "url": "https://play.kankanlive.com/live/1720583434627241.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "文成新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "新昌新闻综合",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "旺苍新闻综合",
+      "group": "地方频道",
+      "url": "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "武义新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "永嘉新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江数码时代",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江民生休闲",
+      "group": "地方频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江经济生活",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江钱江都市",
+      "group": "地方频道",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江钱江频道",
+      "group": "地方频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "海宁新闻综合",
+      "group": "地方频道",
+      "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "清河经济综艺",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "缙云新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "苍南新闻综合",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "萧山新闻综合",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "诸暨新闻综合",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "象山新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "辉南新闻综合",
+      "group": "地方频道",
+      "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "邯郸公共频道",
+      "group": "地方频道",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "镇江新闻综合",
+      "group": "地方频道",
+      "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "雅安新闻综合",
+      "group": "地方频道",
+      "url": "https://play.yunxya.com/channellive/xinwen.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "龙泉新闻综合",
+      "group": "地方频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "龙游新闻综合",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "龙游生活娱乐",
+      "group": "地方频道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江钱江都市",
+      "group": "☘️浙江频道",
+      "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "浙江公共新闻",
+      "group": "☘️浙江频道",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "嵊州新闻综合",
+      "group": "☘️浙江频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "上海第一财经",
+      "group": "☘️上海频道",
+      "url": "https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "靖江新闻综合",
+      "group": "☘️江苏频道",
+      "url": "http://ls.qingting.fm/live/23797.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "长沙新闻综合",
+      "group": "☘️湖南频道",
+      "url": "http://ls.qingting.fm/live/4877.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "荆门新闻综合",
+      "group": "☘️湖北频道",
+      "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "灌阳新闻综合",
+      "group": "☘️广西频道",
+      "url": "https://ls.qingting.fm/live/5043/64k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "泸县新闻综合",
+      "group": "☘️四川频道",
+      "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "泸县新闻综合",
+      "group": "☘️四川频道",
+      "url": "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "三明新闻综合",
+      "group": "☘️福建频道",
+      "url": "http://ls.qingting.fm/live/4885.m3u8",
+      "format": "hls",
+      "checked": 1797053124
+    },
+    {
+      "name": "三明新闻综合",
+      "group": "☘️福建频道",
+      "url": "https://ls.qingting.fm/live/5022100/64k.m3u8",
+      "format": "hls",
+      "checked": 1797053124
     },
     {
       "name": "Zee Kannada News",
@@ -282,128 +1556,9 @@
       "checked": 1797051881
     },
     {
-      "name": "音乐现场",
-      "group": "🎵音乐频道",
-      "url": "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
       "name": "Lietuvos Rytas TV",
       "group": "Lithuania",
       "url": "https://live.lietuvosryto.tv/live/hls/eteris.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Delfi TV",
-      "group": "Lithuania",
-      "url": "https://s1.dcdn.lt/live/televizija/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "One",
-      "group": "Malta",
-      "url": "https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "TeleFormula",
-      "group": "Mexico",
-      "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Antenna Sicilia",
-      "group": "Italy",
-      "url": "https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Guangdong Satellite TV",
-      "group": "Undefined",
-      "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Harbin Movie Channel",
-      "group": "Movies",
-      "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Hebei TV",
-      "group": "General",
-      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Hunan Economy Channel",
-      "group": "General",
-      "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Hunan TV",
-      "group": "Undefined",
-      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "GB News",
-      "group": "UK",
-      "url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "PTV (Ukraine)",
-      "group": "News",
-      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Public TV",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/439/master.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Pudhari News",
-      "group": "News",
-      "url": "https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Puranoticia TV",
-      "group": "News",
-      "url": "https://pnt.janusmedia.tv/hls/pnt.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Puthiya Thalaimurai",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/1261/master.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Puthiya Thalaimurai Express",
-      "group": "News",
-      "url": "https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8",
       "format": "hls",
       "checked": 1797051881
     },
@@ -427,153 +1582,6 @@
       "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8",
       "format": "hls",
       "checked": 1797051881
-    },
-    {
-      "name": "Radio Uno Tacna",
-      "group": "News",
-      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Rai News 24 HD",
-      "group": "News",
-      "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Raj News Kannada",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/1507/master.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Raj News Malayalam",
-      "group": "News",
-      "url": "https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Raj News Telugu",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/279/master.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "RCV TV",
-      "group": "News",
-      "url": "https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Realitatea TV",
-      "group": "News",
-      "url": "https://realitatealive.md/tv/rlive.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Red TV Lebanon",
-      "group": "News",
-      "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Red+",
-      "group": "Entertainment;General;News",
-      "url": "https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8",
-      "format": "hls",
-      "checked": 1797051881
-    },
-    {
-      "name": "Now Rock",
-      "group": "UK",
-      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797051610
-    },
-    {
-      "name": "Zee 24 Ghanta",
-      "group": "News",
-      "url": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8",
-      "format": "hls",
-      "checked": 1797051610
-    },
-    {
-      "name": "Zee 24 Kalak",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8",
-      "format": "hls",
-      "checked": 1797051610
-    },
-    {
-      "name": "Zee 24 Taas",
-      "group": "News",
-      "url": "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8",
-      "format": "hls",
-      "checked": 1797051610
-    },
-    {
-      "name": "Zee Bharat",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8",
-      "format": "hls",
-      "checked": 1797051610
-    },
-    {
-      "name": "Zee Delhi NCR Haryana",
-      "group": "News",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8",
-      "format": "hls",
-      "checked": 1797051610
-    },
-    {
-      "name": "TalkTV",
-      "group": "UK",
-      "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797001188
-    },
-    {
-      "name": "Bloomberg TV",
-      "group": "UK",
-      "url": "https://bloomberg.com/media-manifest/streams/eu.m3u8",
-      "format": "hls",
-      "checked": 1797001188
-    },
-    {
-      "name": "Arirang World",
-      "group": "UK",
-      "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8",
-      "format": "hls",
-      "checked": 1797001188
-    },
-    {
-      "name": "Now 70s",
-      "group": "UK",
-      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797001188
-    },
-    {
-      "name": "Now 80s",
-      "group": "UK",
-      "url": "https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8",
-      "format": "hls",
-      "checked": 1797001188
-    },
-    {
-      "name": "Antenna Sud",
-      "group": "Italy",
-      "url": "https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8",
-      "format": "hls",
-      "checked": 1796942145
     }
   ],
   "education": {
