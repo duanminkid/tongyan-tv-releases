@@ -29,4 +29,11 @@ jobs:
           git add catalog/latest.json catalog/live.m3u catalog/live-quan.txt catalog/health.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified source catalog'
-          git push origin HEAD:main
+          # 别的推送（比如发 apk）可能刚好落在本任务前面，直接 push 会被拒；先变基再推，最多重试三次
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          echo "目录推送连续三次被拒" >&2
+          exit 1
