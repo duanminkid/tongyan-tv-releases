@@ -19,37 +19,6 @@
       ]
     },
     {
-      "name": "樱花动漫",
-      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "量子资源 · 新接口",
-      "url": "https://lzzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
       "name": "如意资源网",
       "url": "https://www.ryzy1.tv/api.php/provide/vod",
       "kinds": [
@@ -65,16 +34,6 @@
       ]
     },
     {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
       "name": "木吉资源",
       "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "kinds": [
@@ -82,10 +41,11 @@
       ]
     },
     {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "movie",
+        "variety"
       ]
     },
     {
@@ -165,11 +125,51 @@
       ]
     },
     {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "name": "樱花动漫",
+      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
       "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
         "movie",
+        "tv",
         "variety"
+      ]
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "量子资源 · 新接口",
+      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -192,12 +192,6 @@
     }
   ],
   "liveRoutes": [
-    {
-      "number": 31,
-      "name": "CCTV-5",
-      "group": "五大联赛",
-      "url": "http://yanshifen.top:8889/rtp/239.77.0.34:5146"
-    },
     {
       "number": 31,
       "name": "CCTV-5",
@@ -238,12 +232,6 @@
       "number": 33,
       "name": "风云足球",
       "group": "五大联赛",
-      "url": "http://yanshifen.top:8889/rtp/239.253.43.20:5146"
-    },
-    {
-      "number": 33,
-      "name": "风云足球",
-      "group": "五大联赛",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
     },
     {
@@ -256,12 +244,6 @@
       "number": 34,
       "name": "广东体育",
       "group": "五大联赛",
-      "url": "http://yanshifen.top:8889/rtp/239.77.0.6:5146"
-    },
-    {
-      "number": 34,
-      "name": "广东体育",
-      "group": "五大联赛",
       "url": "http://120.198.84.146:9901/tsfile/live/1015_1.m3u8"
     },
     {
@@ -269,12 +251,6 @@
       "name": "广州竞赛",
       "group": "五大联赛",
       "url": "http://yanshifen.top:8889/rtp/239.253.43.70:5146"
-    },
-    {
-      "number": 36,
-      "name": "深圳体育健康",
-      "group": "五大联赛",
-      "url": "http://yanshifen.top:8889/rtp/239.77.1.8:5146"
     },
     {
       "number": 37,
@@ -443,6 +419,18 @@
       "name": "队报频道 L'Équipe",
       "group": "五大联赛",
       "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
+    },
+    {
+      "number": 31,
+      "name": "CCTV-5",
+      "group": "五大联赛",
+      "url": "http://173.208.234.146/live/cctv5.m3u8"
+    },
+    {
+      "number": 32,
+      "name": "CCTV-5+",
+      "group": "五大联赛",
+      "url": "http://107.150.60.122/live/cctv5p.m3u8"
     },
     {
       "number": 19,
@@ -680,7 +668,7 @@
       }
     ]
   },
-  "liveDigest": "188c65ffb0c46aec28d976fee062833a20563d671db190b7a1a5962dde677e02",
+  "liveDigest": "f9638c798e8ef80c0b3907e8de91051ce6c41ce99803b26c31d448feeaa6e29c",
   "sourceCoverage": {
     "education": 0,
     "anime": 11,
@@ -691,5 +679,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797165756000
+  "revision": 1797167665000
 }
