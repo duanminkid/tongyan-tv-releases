@@ -19,18 +19,27 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "樱花动漫",
+      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "如意资源",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
       "kinds": [
+        "anime",
         "movie",
+        "tv",
         "variety"
+      ]
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -53,6 +62,30 @@
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
         "variety"
+      ]
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -132,23 +165,6 @@
       ]
     },
     {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
       "name": "🌼如意┃影视🌼",
       "url": "http://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
@@ -157,10 +173,11 @@
       ]
     },
     {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "movie",
+        "variety"
       ]
     }
   ],
@@ -185,7 +202,7 @@
       "number": 31,
       "name": "CCTV-5",
       "group": "五大联赛",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5"
+      "url": "http://107.150.60.122/live/cctv5hd.m3u8"
     },
     {
       "number": 32,
@@ -197,7 +214,13 @@
       "number": 32,
       "name": "CCTV-5+",
       "group": "五大联赛",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p"
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009"
+    },
+    {
+      "number": 32,
+      "name": "CCTV-5+",
+      "group": "五大联赛",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub"
     },
     {
       "number": 33,
@@ -218,6 +241,18 @@
       "url": "http://yanshifen.top:8889/rtp/239.253.43.20:5146"
     },
     {
+      "number": 33,
+      "name": "风云足球",
+      "group": "五大联赛",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
+    },
+    {
+      "number": 33,
+      "name": "风云足球",
+      "group": "五大联赛",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq"
+    },
+    {
       "number": 34,
       "name": "广东体育",
       "group": "五大联赛",
@@ -228,18 +263,6 @@
       "name": "广东体育",
       "group": "五大联赛",
       "url": "http://120.198.84.146:9901/tsfile/live/1015_1.m3u8"
-    },
-    {
-      "number": 34,
-      "name": "广东体育",
-      "group": "五大联赛",
-      "url": "http://php.jdshipin.com/PLTV/iptv.php?id=gdty"
-    },
-    {
-      "number": 35,
-      "name": "广州竞赛",
-      "group": "五大联赛",
-      "url": "http://yanshifen.top:8889/rtp/239.253.43.75:5146"
     },
     {
       "number": 35,
@@ -272,58 +295,16 @@
       "url": "http://gxlive.snrtv.com/sx7-SD.m3u8"
     },
     {
-      "number": 39,
-      "name": "纬来体育",
+      "number": 43,
+      "name": "beIN体育1",
       "group": "五大联赛",
-      "url": "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8"
-    },
-    {
-      "number": 39,
-      "name": "纬来体育",
-      "group": "五大联赛",
-      "url": "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8"
-    },
-    {
-      "number": 39,
-      "name": "纬来体育",
-      "group": "五大联赛",
-      "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8"
-    },
-    {
-      "number": 40,
-      "name": "足球频道",
-      "group": "五大联赛",
-      "url": "https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8"
-    },
-    {
-      "number": 41,
-      "name": "精品体育",
-      "group": "五大联赛",
-      "url": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8"
-    },
-    {
-      "number": 41,
-      "name": "精品体育",
-      "group": "五大联赛",
-      "url": "https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8"
-    },
-    {
-      "number": 41,
-      "name": "精品体育",
-      "group": "五大联赛",
-      "url": "https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9b30ca7.m3u8"
-    },
-    {
-      "number": 42,
-      "name": "百事通体育",
-      "group": "五大联赛",
-      "url": "http://yanshifen.top:8889/rtp/239.253.43.118:5146"
+      "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
     },
     {
       "number": 43,
       "name": "beIN体育1",
       "group": "五大联赛",
-      "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
     },
     {
       "number": 44,
@@ -407,25 +388,7 @@
       "number": 53,
       "name": "TNT体育",
       "group": "五大联赛",
-      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
-    },
-    {
-      "number": 53,
-      "name": "TNT体育",
-      "group": "五大联赛",
-      "url": "http://181.78.79.131:8000/play/a0mo"
-    },
-    {
-      "number": 53,
-      "name": "TNT体育",
-      "group": "五大联赛",
       "url": "http://181.78.79.131:8000/play/a0q9"
-    },
-    {
-      "number": 54,
-      "name": "Arena Sport 1",
-      "group": "五大联赛",
-      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
     },
     {
       "number": 55,
@@ -437,37 +400,13 @@
       "number": 56,
       "name": "Eurosport 1",
       "group": "五大联赛",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8"
-    },
-    {
-      "number": 56,
-      "name": "Eurosport 1",
-      "group": "五大联赛",
       "url": "http://213.91.179.28:8000/play/a05y"
-    },
-    {
-      "number": 56,
-      "name": "Eurosport 1",
-      "group": "五大联赛",
-      "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
-    },
-    {
-      "number": 57,
-      "name": "Eurosport 2",
-      "group": "五大联赛",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8"
     },
     {
       "number": 57,
       "name": "Eurosport 2",
       "group": "五大联赛",
       "url": "http://213.91.179.28:8000/play/a04b"
-    },
-    {
-      "number": 57,
-      "name": "Eurosport 2",
-      "group": "五大联赛",
-      "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8"
     },
     {
       "number": 58,
@@ -533,6 +472,48 @@
   "education": {
     "cctv-poems": [
       {
+        "title": "梅花",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5259fee892104f989d001be6e1813446/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/09/VIDEv01BRSyiDdEVbaT6LHHm261209.shtml"
+        }
+      },
+      {
+        "title": "江南逢李龟年",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/f74218deac484d3c996577ea8b998261/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/08/VIDEKkUxyfWZphAHVREhQXlu261208.shtml"
+        }
+      },
+      {
+        "title": "望庐山瀑布",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/d4e831b050da4107a82889877dafdddc/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2025/02/06/VIDEzf7LPJd0J2XVOW6IDDYF250206.shtml"
+        }
+      },
+      {
+        "title": "游子吟",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/b93ba493f067478c9849a29cdc0e9f41/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2024/10/22/VIDEI9HsXtft9nvqvzvKufN5241022.shtml"
+        }
+      },
+      {
+        "title": "小儿垂钓",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/12780ca24fc34b6cad7107cbc3012414/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2024/10/21/VIDEhMbHHVj7RcU5nHYrtAgZ241021.shtml"
+        }
+      },
+      {
+        "title": "出塞",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/c890851396ee43b0aa540b537b2b00f7/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2024/10/19/VIDELvL9lW7aROwn6cQiinNi241019.shtml"
+        }
+      },
+      {
         "title": "塞下曲",
         "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/0bc039c0a1ec41e8b14c193b78e5bfcb/main.m3u8?maxbr=2048",
         "headers": {
@@ -568,49 +549,56 @@
         }
       },
       {
-        "title": "游子吟",
-        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/b93ba493f067478c9849a29cdc0e9f41/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2024/10/22/VIDEI9HsXtft9nvqvzvKufN5241022.shtml"
-        }
-      },
-      {
         "title": "塞下曲",
         "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/0bc039c0a1ec41e8b14c193b78e5bfcb/main.m3u8?maxbr=2048",
         "headers": {
           "Referer": "https://tv.cctv.com/2026/12/03/VIDE6eu4LzV6VYn8mXPbK9rJ261203.shtml"
         }
-      },
-      {
-        "title": "静夜思",
-        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/f891714220b1409185ed4c248c1330c2/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2026/02/03/VIDENw7c5GRXTQogyXIrCgJ9260203.shtml"
-        }
-      },
-      {
-        "title": "枫桥夜泊",
-        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/11c46cc689b746f2ab27eccc383ef3c6/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2026/02/02/VIDEqboFALonsziRc4SjUTfa260202.shtml"
-        }
-      },
-      {
-        "title": "画鸡",
-        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/bd2bd4d69d5745cfa488f005f9049188/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2025/09/26/VIDEUpTQZnpwdMJvpmHNz2cn250926.shtml"
-        }
-      },
-      {
-        "title": "赋得古原草送别",
-        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/11c2eedacb0b4d82834e99b06b32d9c0/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2025/09/25/VIDEiEMAjycvrWWjc5nnHYyL250925.shtml"
-        }
       }
     ],
     "cctv-textbooks": [
+      {
+        "title": "名家笔下的山河——吴冠中篇",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/e5902d55158b4a74a78a8b32b2fa0b6f/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/11/VIDEu1BrON3yxMZch9AUiT5b261211.shtml"
+        }
+      },
+      {
+        "title": "名家笔下的山河——吴伯箫篇",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/1d8e5269899f46dea7f6ca9b5bd1a863/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/10/VIDEaLg7GockBWGYC8mUVUtn261210.shtml"
+        }
+      },
+      {
+        "title": "博物大观——木构玄机",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/ef133dac9d1244d0b24fba95392207bf/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/01/VIDEfoPs5QfAf02mNF1AUJvU261201.shtml"
+        }
+      },
+      {
+        "title": "博物大观——窑火之美",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/9632351f400b43db9b25b31e1e9f5574/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/30/VIDEDIjL3THatK2v76w8bxzf261130.shtml"
+        }
+      },
+      {
+        "title": "先行者——李大钊",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/aeee50eb31c045c9a35b502d0ef47cb5/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/27/VIDEmLAHMVQghqzYiZXAtmG7261127.shtml"
+        }
+      },
+      {
+        "title": "先行者——鲁迅",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/7d860d891a5e4f70b37fb6fce71291e6/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/11/26/VIDEmQZ7M7yeq8CTtHilqHGt261126.shtml"
+        }
+      },
       {
         "title": "博物大观——雅致宋韵",
         "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/a433ad37c3d14c48a5ff63e3845d3b5a/main.m3u8?maxbr=2048",
@@ -633,13 +621,6 @@
         }
       },
       {
-        "title": "博物大观——木构玄机",
-        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/ef133dac9d1244d0b24fba95392207bf/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2026/12/01/VIDEfoPs5QfAf02mNF1AUJvU261201.shtml"
-        }
-      },
-      {
         "title": "博物大观——印刷术",
         "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/e81f13dccbe741abace5bf9c48c3ccba/main.m3u8?maxbr=2048",
         "headers": {
@@ -659,30 +640,23 @@
         "headers": {
           "Referer": "https://tv.cctv.com/2026/11/23/VIDE06MxaASLittVlGZSSmZB261123.shtml"
         }
-      },
-      {
-        "title": "苍茫边塞——琵琶一曲干戈平",
-        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/722e2e558ff54726b1f976856a97e9ae/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2026/11/20/VIDEqA4pDhBzCAZvLKCiMsjW261120.shtml"
-        }
-      },
-      {
-        "title": "苍茫边塞——照见征袍老泪倾",
-        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/f7e3a385be604fbfa02fed7a4bac4ebb/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2026/11/19/VIDEq4FMqx8VZD1uDCXM5YGb261119.shtml"
-        }
-      },
-      {
-        "title": "夜雨潇湘——拜师问道",
-        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/fc248a2e8b4e48cba75732b4c57c977a/main.m3u8?maxbr=2048",
-        "headers": {
-          "Referer": "https://tv.cctv.com/2026/11/18/VIDEey5DmH9BxpLN05woEDtL261118.shtml"
-        }
       }
     ],
     "cctv-wisdom-dance": [
+      {
+        "title": "搭房子",
+        "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/d48ed9c667f547009354d182d901e243/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/11/VIDEckfxUz01OIGOLsjFiASp261211.shtml"
+        }
+      },
+      {
+        "title": "大家一起来跳舞",
+        "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/1dd230f92a484f90b2b543216a102761/main.m3u8?maxbr=2048",
+        "headers": {
+          "Referer": "https://tv.cctv.com/2026/12/10/VIDEqNB3Jty6iL3E1BbXiY6Z261210.shtml"
+        }
+      },
       {
         "title": "手指舞/形状娃娃",
         "url": "https://hls.cntv.lxdns.com/asp/hls/main/0303000a/3/default/1186a86cd7f148199ec97412342b9e3a/main.m3u8?maxbr=2048",
@@ -706,16 +680,16 @@
       }
     ]
   },
-  "liveDigest": "bc7bebb88fa86d27157542f053e6fab5a5ce2adabdc4c8fad00dd2b48b22dcba",
+  "liveDigest": "188c65ffb0c46aec28d976fee062833a20563d671db190b7a1a5962dde677e02",
   "sourceCoverage": {
     "education": 0,
-    "anime": 9,
-    "variety": 9,
-    "tv": 8,
-    "movie": 15
+    "anime": 11,
+    "variety": 10,
+    "tv": 9,
+    "movie": 16
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797135758000
+  "revision": 1797165756000
 }
