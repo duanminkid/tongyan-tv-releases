@@ -26,52 +26,18 @@
       ]
     },
     {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
       "name": "如意资源",
       "url": "https://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "量子资源 · 新接口",
+      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -86,6 +52,15 @@
       "name": "樱花资源",
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
         "variety"
       ]
     },
@@ -157,8 +132,33 @@
       ]
     },
     {
-      "name": "量子资源 · 新接口",
-      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -706,7 +706,7 @@
       }
     ]
   },
-  "liveDigest": "9e68f5d35240926834f71b2890b0921eb72667e6ab96c3469dd2910c9ecbdbeb",
+  "liveDigest": "bc7bebb88fa86d27157542f053e6fab5a5ce2adabdc4c8fad00dd2b48b22dcba",
   "sourceCoverage": {
     "education": 0,
     "anime": 9,
@@ -717,5 +717,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797090136000
+  "revision": 1797135758000
 }
