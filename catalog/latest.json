@@ -3,13 +3,6 @@
   "name": "瞳妍TV片源清单",
   "sources": [
     {
-      "name": "新4K采集",
-      "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
-      "kinds": [
-        "movie"
-      ]
-    },
-    {
       "name": "魔都动漫",
       "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "kinds": [
@@ -115,6 +108,13 @@
         "movie",
         "tv",
         "anime"
+      ]
+    },
+    {
+      "name": "新4K采集",
+      "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
+      "kinds": [
+        "movie"
       ]
     },
     {
@@ -668,7 +668,7 @@
       }
     ]
   },
-  "liveDigest": "809355c414b438af7f907a24dc3908766743cb3c2cb7aa1890393916d83a9020",
+  "liveDigest": "2218c4109f78f4d1b86544c4a971731d22dc6c01f5a81b01a1f5ef52ce8eb6b0",
   "sourceCoverage": {
     "education": 0,
     "anime": 11,
@@ -679,5 +679,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797342820000
+  "revision": 1797409877000
 }
