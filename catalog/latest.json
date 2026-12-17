@@ -19,13 +19,6 @@
       ]
     },
     {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
       "name": "木吉资源",
       "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "kinds": [
@@ -130,6 +123,13 @@
         "movie",
         "tv",
         "anime"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
       ]
     }
   ],
@@ -620,7 +620,7 @@
       }
     ]
   },
-  "liveDigest": "057da3a21870b2bfbb51a5d8dc82187226314d834d77665a3af6d3c6e43c3a66",
+  "liveDigest": "abf125a1bddbca900760717a1c2584d0cbd599f66c5d97322c871ab12ee94efe",
   "sourceCoverage": {
     "education": 0,
     "anime": 5,
@@ -631,5 +631,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797486506000
+  "revision": 1797512307000
 }
