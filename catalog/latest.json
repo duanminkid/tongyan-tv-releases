@@ -19,8 +19,39 @@
       ]
     },
     {
-      "name": "如意资源",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "如意 | 采集",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
       "kinds": [
         "movie",
         "variety"
@@ -31,13 +62,6 @@
       "url": "https://www.ryzy1.tv/api.php/provide/vod",
       "kinds": [
         "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
         "variety"
       ]
     },
@@ -105,44 +129,6 @@
       "kinds": [
         "movie",
         "tv",
-        "anime"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "量子资源 · 新接口",
-      "url": "https://lzzyapi.com/api.php/provide/vod",
-      "kinds": [
         "anime"
       ]
     }
@@ -634,10 +620,10 @@
       }
     ]
   },
-  "liveDigest": "8aef5465ee67a043e834f894f8b2cf9fe720736e2a2cc8faee88997b961f05a2",
+  "liveDigest": "057da3a21870b2bfbb51a5d8dc82187226314d834d77665a3af6d3c6e43c3a66",
   "sourceCoverage": {
     "education": 0,
-    "anime": 7,
+    "anime": 5,
     "variety": 8,
     "tv": 7,
     "movie": 14
@@ -645,5 +631,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797454903000
+  "revision": 1797486506000
 }
