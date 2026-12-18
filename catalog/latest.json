@@ -19,6 +19,14 @@
       ]
     },
     {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "樱花资源",
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
@@ -55,6 +63,20 @@
       "kinds": [
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "💕越南(直连)",
+      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -122,14 +144,6 @@
         "movie",
         "tv",
         "anime"
-      ]
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
       ]
     }
   ],
@@ -620,10 +634,10 @@
       }
     ]
   },
-  "liveDigest": "ad327c018fe76ffc4240ca70fd03c315828692271180cee7589d89cbd56c43b8",
+  "liveDigest": "d8e48a978146b79007630e828023be3c30281bee332f862b3bb59a5d7e64536f",
   "sourceCoverage": {
     "education": 0,
-    "anime": 5,
+    "anime": 7,
     "variety": 8,
     "tv": 7,
     "movie": 14
@@ -631,5 +645,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797544921000
+  "revision": 1797571038000
 }
