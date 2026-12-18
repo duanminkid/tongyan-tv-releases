@@ -19,21 +19,6 @@
       ]
     },
     {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
       "name": "木吉资源",
       "url": "https://mujiziyuan00.com/api.php/provide/vod",
       "kinds": [
@@ -46,6 +31,20 @@
       "kinds": [
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "💕越南(直连)",
+      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -66,15 +65,15 @@
       ]
     },
     {
-      "name": "💕老色逼(直连)",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "厂长┃二号",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "💕越南(直连)",
-      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "name": "♥155(直连)",
+      "url": "https://155api.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -144,6 +143,21 @@
         "movie",
         "tv",
         "anime"
+      ]
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
       ]
     }
   ],
@@ -411,16 +425,16 @@
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8"
     },
     {
-      "number": 13,
-      "name": "CCTV-13",
-      "group": "央视",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
-    },
-    {
       "number": 4,
       "name": "CCTV-4",
       "group": "央视",
       "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
+    },
+    {
+      "number": 13,
+      "name": "CCTV-13",
+      "group": "央视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
     }
   ],
   "education": {
@@ -634,10 +648,10 @@
       }
     ]
   },
-  "liveDigest": "d8e48a978146b79007630e828023be3c30281bee332f862b3bb59a5d7e64536f",
+  "liveDigest": "634af39d9c3844e36257525ec71e5a31bc025e7e01221d538fb1124f871855f7",
   "sourceCoverage": {
     "education": 0,
-    "anime": 7,
+    "anime": 9,
     "variety": 8,
     "tv": 7,
     "movie": 14
@@ -645,5 +659,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797571038000
+  "revision": 1797597626000
 }
