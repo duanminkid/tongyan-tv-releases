@@ -3,6 +3,13 @@
   "name": "瞳妍TV片源清单",
   "sources": [
     {
+      "name": "新4K采集",
+      "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
+      "kinds": [
+        "movie"
+      ]
+    },
+    {
       "name": "魔都动漫",
       "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "kinds": [
@@ -12,8 +19,38 @@
       ]
     },
     {
-      "name": "💕老色逼(直连)",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "♥155(直连)",
+      "url": "https://155api.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -26,34 +63,10 @@
       ]
     },
     {
-      "name": "厂长┃二号",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "movie"
-      ]
-    },
-    {
-      "name": "♥155(直连)",
-      "url": "https://155api.com/api.php/provide/vod/",
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "如意 | 采集",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
-      "kinds": [
-        "movie",
-        "variety"
       ]
     },
     {
@@ -124,39 +137,26 @@
       ]
     },
     {
-      "name": "新4K采集",
-      "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
+      "name": "厂长┃二号",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
         "movie"
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
+        "anime",
         "movie",
         "variety"
       ]
     },
     {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "name": "如意 | 采集",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
       "kinds": [
         "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
         "variety"
       ]
     }
@@ -648,7 +648,7 @@
       }
     ]
   },
-  "liveDigest": "0bfa0fc1a7bc86cab6417d606592dea1d72e57303a2bc1b1f1ba7fad71ec467c",
+  "liveDigest": "aab8e68d2f44a64cd7ac0e6531a44f00edd5f99cc1c3f00632647ce25381c85c",
   "sourceCoverage": {
     "education": 0,
     "anime": 8,
@@ -659,5 +659,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797631000000
+  "revision": 1797656787000
 }
