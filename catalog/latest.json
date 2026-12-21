@@ -19,21 +19,6 @@
       ]
     },
     {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
       "name": "🌼量子┃影视🌼",
       "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "kinds": [
@@ -80,16 +65,8 @@
       ]
     },
     {
-      "name": "如意 | 采集",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🔍魔都动漫",
-      "url": "https://www.moduzy.com/api.php/provide/vod/",
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime",
         "movie",
@@ -97,8 +74,8 @@
       ]
     },
     {
-      "name": "量子资源 · 新接口",
-      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "name": "量子资源(切)",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -171,6 +148,45 @@
       ]
     },
     {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "如意 | 采集",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "🔍魔都动漫",
+      "url": "https://www.moduzy.com/api.php/provide/vod/",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "量子资源 · 新接口",
+      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "💕老色逼(直连)",
       "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
@@ -182,22 +198,6 @@
       "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
         "tv"
-      ]
-    },
-    {
-      "name": "量子资源(切)",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
       ]
     },
     {
@@ -695,7 +695,7 @@
       }
     ]
   },
-  "liveDigest": "d0c885b20ba32a9f93574120ab818a3992a17997d958eb235a1a9bd7ae10c14b",
+  "liveDigest": "09a63626202d1fd36a46d374bf7017b8ab3868017f07dc9711b7f5ff66a0801e",
   "sourceCoverage": {
     "education": 0,
     "anime": 14,
@@ -706,5 +706,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1797831266000
+  "revision": 1797865799000
 }
