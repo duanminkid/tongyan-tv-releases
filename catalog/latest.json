@@ -42,12 +42,10 @@
       ]
     },
     {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "厂长┃二号",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
-        "anime",
-        "movie",
-        "variety"
+        "movie"
       ]
     },
     {
@@ -118,6 +116,15 @@
       ]
     },
     {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
       "name": "♥155(直连)",
       "url": "https://155api.com/api.php/provide/vod/",
       "kinds": [
@@ -177,13 +184,6 @@
       "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "厂长┃二号",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "movie"
       ]
     },
     {
@@ -682,7 +682,7 @@
       }
     ]
   },
-  "liveDigest": "ed9557a1654de966a4983c77ab9459cc0efb23629aa1ec81d0a3ae76fa154cc9",
+  "liveDigest": "2497427420da95b4ab710f1885a0caf3e3fa9da1fd2420ff1d985fed2587c281",
   "sourceCoverage": {
     "education": 0,
     "anime": 14,
@@ -693,5 +693,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798005442000
+  "revision": 1798033416000
 }
