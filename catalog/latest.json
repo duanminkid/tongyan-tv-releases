@@ -12,45 +12,25 @@
       ]
     },
     {
-      "name": "💕老色逼(直连)",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "樱花动漫",
+      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
       "kinds": [
+        "anime",
         "movie",
+        "tv",
         "variety"
       ]
     },
     {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
         "anime"
       ]
@@ -60,6 +40,58 @@
       "url": "https://155api.com/api.php/provide/vod/",
       "kinds": [
         "anime"
+      ]
+    },
+    {
+      "name": "💕越南(直连)",
+      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "玉兔[直连]",
+      "url": "https://apiyutu.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "厂长┃二号[直连]",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "奶香[直连]",
+      "url": "https://naixxzy.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "量子┃二号",
+      "url": "https://lzizy8.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "如意 | 采集",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "kinds": [
+        "movie",
+        "variety"
       ]
     },
     {
@@ -130,8 +162,45 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -152,59 +221,6 @@
         "anime",
         "tv",
         "variety"
-      ]
-    },
-    {
-      "name": "玉兔[直连]",
-      "url": "https://apiyutu.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "奶香[直连]",
-      "url": "https://naixxzy.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "量子┃二号",
-      "url": "https://lzizy8.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "如意 | 采集",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
-      "kinds": [
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "💕越南(直连)",
-      "url": "https://vnzyz.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "厂长┃二号",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "movie"
       ]
     }
   ],
@@ -689,16 +705,16 @@
       }
     ]
   },
-  "liveDigest": "0a2181356f6a478d9141cde228393f5a5b78b5cef7a709e9910fefe2904889c1",
+  "liveDigest": "a767bf29a6b2cca3ddf02c16f2c9c5fc7e366c114f1f8f4759115565f16cee18",
   "sourceCoverage": {
     "education": 0,
-    "anime": 15,
-    "variety": 10,
+    "anime": 17,
+    "variety": 12,
     "tv": 9,
     "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798206102000
+  "revision": 1798239049000
 }
