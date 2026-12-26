@@ -19,39 +19,16 @@
       ]
     },
     {
-      "name": "樱花动漫",
-      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
       "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
         "movie",
-        "tv",
         "variety"
-      ]
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
       ]
     },
     {
       "name": "♥155(直连)",
       "url": "https://155api.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "💕越南(直连)",
-      "url": "https://vnzyz.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -64,37 +41,8 @@
       ]
     },
     {
-      "name": "奶香[直连]",
-      "url": "https://naixxzy.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "量子资源(切)",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/",
+      "name": "💕越南(直连)",
+      "url": "https://vnzyz.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -106,6 +54,34 @@
         "anime",
         "movie",
         "variety"
+      ]
+    },
+    {
+      "name": "厂长┃二号[直连]",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "奶香[直连]",
+      "url": "https://naixxzy.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "辣椒[直连]",
+      "url": "https://apilj.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🔞乐播[直连]",
+      "url": "https://lbapi9.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
       ]
     },
     {
@@ -176,6 +152,59 @@
       ]
     },
     {
+      "name": "樱花动漫",
+      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🥑┃量子┃资源·ok线路1",
+      "url": "https://lzizy1.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "量子资源(切)",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "💕老色逼(直连)",
       "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
@@ -189,35 +218,6 @@
         "anime",
         "movie",
         "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "厂长┃二号[直连]",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "量子┃二号",
-      "url": "https://lzizy8.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
       ]
     }
   ],
@@ -702,16 +702,16 @@
       }
     ]
   },
-  "liveDigest": "1d2b87d8832932aa1b8d95e9aa59ff3d98c580c6515717597ca13dc8297dd141",
+  "liveDigest": "6e0b851f6060aadbf35fae44e135134cc521d5c47f243953732173e776aa6d0e",
   "sourceCoverage": {
     "education": 0,
-    "anime": 17,
-    "variety": 10,
-    "tv": 8,
+    "anime": 19,
+    "variety": 9,
+    "tv": 7,
     "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798289871000
+  "revision": 1798321623000
 }
