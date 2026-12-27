@@ -19,18 +19,17 @@
       ]
     },
     {
-      "name": "💕老色逼(直连)",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "奶香[直连]",
+      "url": "https://naixxzy.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "🔍魔都动漫",
-      "url": "https://www.moduzy.com/api.php/provide/vod/",
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
-        "movie",
-        "variety"
+        "anime"
       ]
     },
     {
@@ -39,20 +38,6 @@
       "kinds": [
         "movie",
         "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "奶香[直连]",
-      "url": "https://naixxzy.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
       ]
     },
     {
@@ -120,6 +105,21 @@
         "movie",
         "tv",
         "anime"
+      ]
+    },
+    {
+      "name": "🔍魔都动漫",
+      "url": "https://www.moduzy.com/api.php/provide/vod/",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
       ]
     },
     {
@@ -701,7 +701,7 @@
       }
     ]
   },
-  "liveDigest": "9fced7467b589e0399eee3ad94752446d29ed3014451a7d88ce10e04bf11d28c",
+  "liveDigest": "7f8fffb14f30afb251786fbf3883230bb3d36bdd7996fd1cc4a41e51121accf4",
   "sourceCoverage": {
     "education": 0,
     "anime": 18,
@@ -712,5 +712,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798350048000
+  "revision": 1798377066000
 }
