@@ -23,6 +23,14 @@ jobs:
           test -f "$APK"
           # 带上校验文件，本机 book 同步和安装校验都靠它
           (cd dist && sha256sum "tongyan-tv-${VERSION}.apk" > SHA256SUMS.txt)
-          gh release view "v${VERSION}" >/dev/null 2>&1 \
-            || gh release create "v${VERSION}" --title "瞳妍tv ${VERSION}" --notes "瞳妍tv ${VERSION}"
-          gh release upload "v${VERSION}" "$APK" "dist/SHA256SUMS.txt" --clobber
+          shopt -s nullglob
+          PATCHES=(dist/tongyan-tv-*-to-"${VERSION}".tyd)
+          if [[ "$VERSION" == "2.9.69" ]]; then
+            test -s dist/tongyan-tv-2.9.68-to-2.9.69.tyd
+          fi
+          FILES=("$APK" dist/SHA256SUMS.txt "${PATCHES[@]}")
+          if gh release view "v${VERSION}" >/dev/null 2>&1; then
+            gh release upload "v${VERSION}" "${FILES[@]}" --clobber
+          else
+            gh release create "v${VERSION}" --verify-tag --title "瞳妍tv ${VERSION}" --notes "瞳妍tv ${VERSION}" "${FILES[@]}"
+          fi
