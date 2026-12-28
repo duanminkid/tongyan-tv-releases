@@ -14,7 +14,16 @@
       "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "kinds": [
         "anime",
-        "movie"
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
       ]
     },
     {
@@ -58,19 +67,13 @@
       "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime",
-        "movie"
+        "movie",
+        "variety"
       ]
     },
     {
       "name": "辣椒[直连]",
       "url": "https://apilj.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "厂长┃二号[直连]",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -143,6 +146,13 @@
       ]
     },
     {
+      "name": "厂长┃二号[直连]",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "玉兔[直连]",
       "url": "https://apiyutu.com/api.php/provide/vod/",
       "kinds": [
@@ -161,14 +171,6 @@
       "url": "https://naixxzy.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
       ]
     },
     {
@@ -699,16 +701,16 @@
       }
     ]
   },
-  "liveDigest": "6dcaa6a11b58009cce83ed6fcc42045cd2142f0089097a2868d242bf32655716",
+  "liveDigest": "b7f69d67826b5c526769b333c08e2ab39c6ff46089ee0f918968d91b30552883",
   "sourceCoverage": {
     "education": 0,
     "anime": 18,
-    "variety": 7,
+    "variety": 9,
     "tv": 7,
     "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798438895000
+  "revision": 1798496681000
 }
