@@ -14,8 +14,7 @@
       "url": "https://caiji.moduapi.cc/api.php/provide/vod",
       "kinds": [
         "anime",
-        "movie",
-        "variety"
+        "movie"
       ]
     },
     {
@@ -41,15 +40,15 @@
       ]
     },
     {
-      "name": "玉兔[直连]",
-      "url": "https://apiyutu.com/api.php/provide/vod/",
+      "name": "💕越南(直连)",
+      "url": "https://vnzyz.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "💕越南(直连)",
-      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -59,8 +58,7 @@
       "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime",
-        "movie",
-        "variety"
+        "movie"
       ]
     },
     {
@@ -71,8 +69,8 @@
       ]
     },
     {
-      "name": "🔞乐播[直连]",
-      "url": "https://lbapi9.com/api.php/provide/vod/",
+      "name": "厂长┃二号[直连]",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -145,15 +143,22 @@
       ]
     },
     {
-      "name": "奶香[直连]",
-      "url": "https://naixxzy.com/api.php/provide/vod/",
+      "name": "玉兔[直连]",
+      "url": "https://apiyutu.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "💕老色逼(直连)",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "🔞乐播[直连]",
+      "url": "https://lbapi9.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "奶香[直连]",
+      "url": "https://naixxzy.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -172,13 +177,6 @@
       "kinds": [
         "movie",
         "variety"
-      ]
-    },
-    {
-      "name": "厂长┃二号[直连]",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "anime"
       ]
     },
     {
@@ -701,16 +699,16 @@
       }
     ]
   },
-  "liveDigest": "6bc0a81c58fab5870edd76606f91c7b41a483d939cf0f52226a769532cc85b63",
+  "liveDigest": "6dcaa6a11b58009cce83ed6fcc42045cd2142f0089097a2868d242bf32655716",
   "sourceCoverage": {
     "education": 0,
     "anime": 18,
-    "variety": 9,
+    "variety": 7,
     "tv": 7,
     "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798409673000
+  "revision": 1798438895000
 }
