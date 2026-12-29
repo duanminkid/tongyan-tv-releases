@@ -72,13 +72,6 @@
       ]
     },
     {
-      "name": "辣椒[直连]",
-      "url": "https://apilj.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
       "name": "索尼资源",
       "url": "https://suoniapi.com/api.php/provide/vod",
       "kinds": [
@@ -146,6 +139,13 @@
       ]
     },
     {
+      "name": "辣椒[直连]",
+      "url": "https://apilj.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "💕老色逼(直连)",
       "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
@@ -179,44 +179,6 @@
       "kinds": [
         "movie",
         "variety"
-      ]
-    },
-    {
-      "name": "樱花动漫",
-      "url": "https://www.yinhuadm.xyz/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "url": "https://lzizy1.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "量子资源(切)",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
       ]
     }
   ],
@@ -701,16 +663,16 @@
       }
     ]
   },
-  "liveDigest": "376ee52d3cbfd4060e3e5ea999f3ca8b5db086d83cf89da4650c13d6079279e7",
+  "liveDigest": "3a143a048775eebd0100ac9a72ca22cbc6d361dba4b1b6b259c05d206ba14a0a",
   "sourceCoverage": {
     "education": 0,
-    "anime": 18,
-    "variety": 9,
-    "tv": 7,
-    "movie": 15
+    "anime": 13,
+    "variety": 8,
+    "tv": 6,
+    "movie": 14
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798527649000
+  "revision": 1798574144000
 }
