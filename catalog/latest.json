@@ -56,8 +56,8 @@
       ]
     },
     {
-      "name": "💕老色逼(直连)",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "玉兔[直连]",
+      "url": "https://apiyutu.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -146,15 +146,15 @@
       ]
     },
     {
-      "name": "厂长┃二号[直连]",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
+      "name": "💕老色逼(直连)",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
     },
     {
-      "name": "玉兔[直连]",
-      "url": "https://apiyutu.com/api.php/provide/vod/",
+      "name": "厂长┃二号[直连]",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -701,7 +701,7 @@
       }
     ]
   },
-  "liveDigest": "b7f69d67826b5c526769b333c08e2ab39c6ff46089ee0f918968d91b30552883",
+  "liveDigest": "376ee52d3cbfd4060e3e5ea999f3ca8b5db086d83cf89da4650c13d6079279e7",
   "sourceCoverage": {
     "education": 0,
     "anime": 18,
@@ -712,5 +712,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798496681000
+  "revision": 1798527649000
 }
