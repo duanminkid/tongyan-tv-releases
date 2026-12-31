@@ -17,6 +17,7 @@ CCTV15,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ
 CCTV5+,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 CCTV-16奥林匹克,https://fastlink.cokey.xyz/k-web/ku9/py/f/1ZBGH5/gat.py?id=cctv16
 CCTV17,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+CCTV16,http://221.221.137.78:9000/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV16,http://58.48.105.116:4000/rtp/239.69.1.247:11124
 CCTV16,http://0752.0752hd.xyz:6677/udp/239.77.0.165:5146
 卫视,#genre#
