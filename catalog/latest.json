@@ -19,6 +19,13 @@
       ]
     },
     {
+      "name": "厂长┃二号[直连]",
+      "url": "https://api.changzhang.tv/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "奶香[直连]",
       "url": "https://naixxzy.com/api.php/provide/vod/",
       "kinds": [
@@ -38,6 +45,7 @@
       "name": "🔍魔都动漫",
       "url": "https://www.moduzy.com/api.php/provide/vod/",
       "kinds": [
+        "anime",
         "movie",
         "variety"
       ]
@@ -55,20 +63,6 @@
       "kinds": [
         "movie",
         "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
       ]
     },
     {
@@ -139,6 +133,20 @@
       ]
     },
     {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
       "name": "量子",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
@@ -196,13 +204,6 @@
       "url": "https://vnzyz.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "厂长┃二号[直连]",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "movie"
       ]
     }
   ],
@@ -651,16 +652,16 @@
       }
     ]
   },
-  "liveDigest": "1b98a38820bfce1a228d0505b863da29884627568c0ffbdf21ba9b6904690617",
+  "liveDigest": "6f9fccd74d2953bf30ef1eb316c720c57495138aed5bbdea4077ccf364f6f363",
   "sourceCoverage": {
     "education": 0,
-    "anime": 14,
+    "anime": 16,
     "variety": 9,
     "tv": 8,
-    "movie": 16
+    "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798792901000
+  "revision": 1798832969000
 }
