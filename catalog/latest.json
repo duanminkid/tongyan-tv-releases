@@ -19,26 +19,17 @@
       ]
     },
     {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
       "kinds": [
-        "anime"
+        "movie",
+        "variety"
       ]
     },
     {
       "name": "樱花资源",
       "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "kinds": [
-        "variety"
-      ]
-    },
-    {
-      "name": "🌼量子┃影视🌼",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "kinds": [
-        "anime",
-        "movie",
-        "tv",
         "variety"
       ]
     },
@@ -60,52 +51,6 @@
     {
       "name": "💕越南(直连)",
       "url": "https://vnzyz.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "辣椒",
-      "url": "https://apilj.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "155",
-      "url": "https://155api.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🔍魔都动漫",
-      "url": "https://www.moduzy.com/api.php/provide/vod/",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "🔞乐播[直连]",
-      "url": "https://lbapi9.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "量子资源 · 新接口",
-      "url": "https://lzzyapi.com/api.php/provide/vod",
       "kinds": [
         "anime"
       ]
@@ -178,6 +123,69 @@
       ]
     },
     {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🌼量子┃影视🌼",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "kinds": [
+        "anime",
+        "movie",
+        "tv",
+        "variety"
+      ]
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "辣椒",
+      "url": "https://apilj.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "155",
+      "url": "https://155api.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🔍魔都动漫",
+      "url": "https://www.moduzy.com/api.php/provide/vod/",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "🔞乐播[直连]",
+      "url": "https://lbapi9.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "量子资源 · 新接口",
+      "url": "https://lzzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "厂长┃二号[直连]",
       "url": "https://api.changzhang.tv/api.php/provide/vod/",
       "kinds": [
@@ -196,14 +204,6 @@
       "url": "https://apiyutu.com/api.php/provide/vod/",
       "kinds": [
         "anime"
-      ]
-    },
-    {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
       ]
     },
     {
@@ -653,7 +653,7 @@
       }
     ]
   },
-  "liveDigest": "e84b0bc15fbb627aeaf07a70e652aa1d35060ee76f4bf8e7512590f1a00d599c",
+  "liveDigest": "b535b39ab3856bbe33be6ff63b11fc7e6da7727e774502648c8052dc0e988978",
   "sourceCoverage": {
     "education": 0,
     "anime": 17,
@@ -664,5 +664,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798855931000
+  "revision": 1798869886000
 }
