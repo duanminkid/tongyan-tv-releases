@@ -418,12 +418,6 @@
       "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
     },
     {
-      "number": 63,
-      "name": "Digi Sport 2",
-      "group": "五大联赛",
-      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080"
-    },
-    {
       "number": 19,
       "name": "CGTN",
       "group": "央视",
@@ -653,7 +647,7 @@
       }
     ]
   },
-  "liveDigest": "b535b39ab3856bbe33be6ff63b11fc7e6da7727e774502648c8052dc0e988978",
+  "liveDigest": "b5c3dc166a7c9968257bafa0b5c1ad1fa058f923637f923f95e9d28580ebea3a",
   "sourceCoverage": {
     "education": 0,
     "anime": 17,
@@ -664,5 +658,5 @@
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798869886000
+  "revision": 1798879291000
 }
