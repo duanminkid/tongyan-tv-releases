@@ -19,40 +19,56 @@
       ]
     },
     {
-      "name": "如意资源网",
-      "url": "https://www.ryzy1.tv/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "樱花资源",
-      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
       "kinds": [
         "variety"
       ]
     },
     {
-      "name": "木吉资源",
-      "url": "https://mujiziyuan00.com/api.php/provide/vod",
-      "kinds": [
-        "tv"
-      ]
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "kinds": [
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "💕越南(直连)",
-      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "name": "玉兔",
+      "url": "https://apiyutu.com/api.php/provide/vod/",
       "kinds": [
         "anime"
+      ]
+    },
+    {
+      "name": "🌼魔都┃影视🌼",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "辣椒",
+      "url": "https://apilj.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "155",
+      "url": "https://155api.com/api.php/provide/vod",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "奶香[直连]",
+      "url": "https://naixxzy.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
+      "name": "🔍魔都动漫",
+      "url": "https://www.moduzy.com/api.php/provide/vod/",
+      "kinds": [
+        "anime",
+        "movie",
+        "variety"
       ]
     },
     {
@@ -123,6 +139,43 @@
       ]
     },
     {
+      "name": "如意资源网",
+      "url": "https://www.ryzy1.tv/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "kinds": [
+        "variety"
+      ]
+    },
+    {
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod",
+      "kinds": [
+        "tv"
+      ]
+    },
+    {
+      "name": "🌼如意┃影视🌼",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "kinds": [
+        "movie",
+        "variety"
+      ]
+    },
+    {
+      "name": "💕越南(直连)",
+      "url": "https://vnzyz.com/api.php/provide/vod/",
+      "kinds": [
+        "anime"
+      ]
+    },
+    {
       "name": "量子",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "kinds": [
@@ -136,38 +189,6 @@
         "anime",
         "movie",
         "tv",
-        "variety"
-      ]
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "kinds": [
-        "anime",
-        "movie",
-        "variety"
-      ]
-    },
-    {
-      "name": "辣椒",
-      "url": "https://apilj.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "155",
-      "url": "https://155api.com/api.php/provide/vod",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "🔍魔都动漫",
-      "url": "https://www.moduzy.com/api.php/provide/vod/",
-      "kinds": [
-        "anime",
-        "movie",
         "variety"
       ]
     },
@@ -188,20 +209,6 @@
     {
       "name": "厂长┃二号[直连]",
       "url": "https://api.changzhang.tv/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "奶香[直连]",
-      "url": "https://naixxzy.com/api.php/provide/vod/",
-      "kinds": [
-        "anime"
-      ]
-    },
-    {
-      "name": "玉兔[直连]",
-      "url": "https://apiyutu.com/api.php/provide/vod/",
       "kinds": [
         "anime"
       ]
@@ -647,16 +654,16 @@
       }
     ]
   },
-  "liveDigest": "b5c3dc166a7c9968257bafa0b5c1ad1fa058f923637f923f95e9d28580ebea3a",
+  "liveDigest": "96c4427df9def8ce5f89b3a76cd1f7f718c85e8f671a1db48fb675d56358b4df",
   "sourceCoverage": {
     "education": 0,
     "anime": 17,
-    "variety": 9,
+    "variety": 10,
     "tv": 8,
     "movie": 15
   },
   "educationResearch": {
     "wowTitleMatches": 0
   },
-  "revision": 1798879291000
+  "revision": 1798897107000
 }
